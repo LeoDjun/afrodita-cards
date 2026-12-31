@@ -1,0 +1,2159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Вытяните одну или три метафорические карты. 150 иллюстраций, вопросы для размышления и личный дневник на вашем устройстве.">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leodjun.github.io/afrodita-cards/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://leodjun.github.io/afrodita-cards/pearl.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="760">
+  <meta property="og:image:height" content="1140">
+  <meta property="og:image:alt" content="Жемчужина в акварельной раковине">
+  <meta property="og:title" content="Жемчужина Афродиты">
+  <meta property="og:description" content="Вытяните одну или три метафорические карты. 150 иллюстраций, вопросы для размышления и личный дневник на вашем устройстве.">
+  <link rel="manifest" href="app.webmanifest">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RvxZfplFq31EL2JfHp7HP2CN2sYDFah3gNgEPFxBadg='; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101737">
+  <meta name="referrer" content="no-referrer">
+  <link rel="apple-touch-icon" href="icon180.png">
+  <title>Жемчужина Афродиты · Метафорические карты</title>
+  <link rel="icon" href="shell.svg">
+  <style>#offline{font-size:14px;color:var(--soft);gap:6px;min-width:94px;line-height:1.35;white-space:nowrap;border-radius:30px;border:1px solid var(--edge);padding:0 12px;background:#0b153942;font-variant-numeric:tabular-nums}
+#offline.cached,#offline:hover{color:var(--gold);border-color:#eac88c7a}
+#offlineIcon{display:inline-flex}
+#offline .icon{width:17px;height:17px}
+#offlineSheet{max-width:525px}
+#offlineSheet h3{font-size:27px;margin:19px 0 11px}
+#connection{font-size:17px;line-height:1.5;color:var(--gold)}
+#available{color:var(--soft);margin:6px 0}
+#allCards{display:block;margin:14px 0 5px;width:100%;height:7px;border:0;border-radius:10px;overflow:hidden;accent-color:var(--gold);background:#ffffff28}
+#allCards::-webkit-progress-bar{background:#ffffff28}
+#allCards::-webkit-progress-value{background:var(--gold)}
+#retry{margin:10px 0}
+#iosSteps ol{font-size:16px;line-height:1.55;padding-left:1.35em;margin:0}
+#iosSteps li+li{margin-top:7px}
+#localHint{border-top:1px solid #efd49a3b;padding-top:16px;margin-top:18px;line-height:1.65;font-size:14px;color:var(--hint)}
+@media(max-width:1080px){#wide{display:none}#offline{min-width:88px;font-size:13px;padding:0 9px}}
+@media(min-width:801px) and (max-width:930px){.top .brand{font-size:18px}.top .brand img{width:33px}.top nav{gap:16px}}
+@media(max-width:420px){.top .brand{font-size:20px;gap:5px}.brand img{width:36px}.utilities{gap:5px}#offline{gap:3px}}
+@media(max-width:360px){.top .brand{font-size:17px;gap:4px}.brand img{width:31px}#offline{min-width:78px;padding:0 6px}}
+@media(min-width:600px) and (max-width:750px) and (max-height:500px){.top .brand span{display:none}.top nav{gap:13px}}
+
+@font-face{font-family:Cormorant;src:url("title.woff2") format("woff2");font-style:normal;font-weight:300 700;font-display:swap}
+@font-face{font-family:Cormorant;src:url("italic.woff2") format("woff2");font-style:italic;font-weight:500;font-display:swap}
+@font-face{font-family:Manrope;src:url("text.woff2") format("woff2");font-weight:200 800;font-display:swap}
+:root{
+ color-scheme:dark;
+ --gold:#f6d39a;--white:#fff8ef;--soft:#dee0f0;--hint:#bcbfd6;--ink:#161835;
+ --edge:rgba(230,221,233,.3);--tint:rgba(212,217,255,.065);
+ --type:Manrope,"Segoe UI",Arial,sans-serif;--display:Cormorant,Georgia,serif;
+ --head:clamp(82px,11.6svh,122px);
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:#080e26;scrollbar-color:#636984 #111832}
+body{margin:0;padding-top:env(safe-area-inset-top,0px);font:500 16px/1.55 var(--type);color:var(--white);-webkit-font-smoothing:antialiased;isolation:isolate}
+dialog:not([open]){display:none}
+dialog.legacy[open]{position:fixed;z-index:40;inset:0;margin:auto;max-height:90vh;box-shadow:0 0 0 120vmax #070d22de}
+body:has(dialog[open]){overflow:hidden}
+button,input,textarea,select{font:inherit;color:inherit}
+button,select{cursor:pointer;touch-action:manipulation}
+button{background:none;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:10px;line-height:1.35;font-weight:600;min-height:44px;transition:background .2s,border-color .2s,color .2s,box-shadow .25s,transform .2s,opacity .2s}
+button:active:not(:disabled){transform:scale(.97)}
+button:disabled{opacity:.52;cursor:default}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid #ffe4ad;outline-offset:4px}
+input,textarea,select{outline:none;border-radius:0;border:0;background:transparent}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.06;text-wrap:balance}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.defs{position:absolute;inset:0;pointer-events:none}
+.icon{width:21px;height:21px;flex:none}
+.sky{position:fixed;z-index:-2;inset:0;pointer-events:none;background:linear-gradient(180deg,#0a102515 60%,#060e2626 84%,#03092356),url("sea.webp") no-repeat center bottom/100% 100%}
+#stars{position:absolute;inset:0;overflow:hidden}
+#stars b,.glow{position:absolute;aspect-ratio:1;border-radius:50%;background:#fff4cd;box-shadow:0 0 5px 1px #ffe0a669}
+#stars b:nth-child(5n){animation:twinkle 6s ease-in-out infinite}
+#stars b:nth-child(11n){transform:scale(1.3);box-shadow:0 0 7px 2px #ffddb189}
+@keyframes twinkle{50%{opacity:.16}}
+#frame{max-width:1920px;margin:0 auto}
+.top{width:89.2%;max-width:1680px;height:var(--head);margin:auto;position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.top:after{content:"";position:absolute;bottom:0;width:100%;height:1px;background:linear-gradient(90deg,transparent 0%,#f0d8b04a 12%,#f0d8b039 87%,transparent)}
+.brand{display:inline-flex;align-items:center;justify-self:start;gap:13px;font:600 clamp(24px,2.05vw,36px)/1 var(--display);letter-spacing:.108em;text-transform:uppercase}
+.brand img{width:clamp(43px,3.6vw,64px);height:auto}
+.brand span{padding-top:.13em}
+nav,.utilities{display:flex;align-items:center}
+nav{gap:clamp(26px,3.1vw,63px);height:100%}
+nav button{position:relative;min-height:56px;color:var(--soft);font-size:clamp(14px,1.05vw,18px);font-weight:550;gap:10px}
+nav button.current,nav button:hover,.subtle:hover,.iconBtn:hover,.deckInfo button:hover{color:var(--gold)}
+nav button.current:after{content:"";position:absolute;bottom:1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#ebc995 18% 82%,transparent)}
+nav button.current:before{content:"";position:absolute;bottom:-1.5px;left:50%;width:6px;height:6px;background:var(--gold);box-shadow:0 0 0 4px #0e1535;transform:rotate(45deg);z-index:1}
+.utilities{justify-self:end;gap:13px}
+.circle,.iconBtn{width:44px;height:44px;border-radius:50%;flex:none}
+.circle{border:1px solid var(--edge);background:#10163640;color:#f6efdf}
+.circle:hover,.circle[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#f6d39a10}
+.circle .icon{width:20px;height:20px}
+main{outline:0!important}
+.layout,#reading{min-height:calc(100vh - 100px);min-height:calc(100svh - var(--head) - env(safe-area-inset-top,0px));margin:auto;display:grid;width:82%;max-width:1510px;align-content:center;position:relative}
+.layout{
+ --unit:min(43vw,73svh,795px);--fs:clamp(64px,min(7.55vw,12.6svh),143px);
+ grid-template-columns:46% 54%;grid-template-rows:auto auto;padding:32px 0 clamp(56px,10svh,136px)
+}
+.intro{grid-column:1;grid-row:1;align-self:end;position:relative;z-index:2}
+.eyebrow{display:flex;align-items:center;gap:16px;color:var(--gold);font-size:clamp(11px,.88vw,15px);font-weight:650;line-height:1.5;text-transform:uppercase;letter-spacing:.23em}
+.sunline{width:54px;height:1px;position:relative;background:linear-gradient(90deg,#ebc37d55,#ffdea1);flex:none}
+.sunline:before{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 9px #ffe2a251}
+h1{font-size:var(--fs);line-height:.94;letter-spacing:-.045em;margin:.27em 0 .29em -.038em;font-weight:500;text-shadow:0 3px 30px #1013332b}
+h1 em{font-weight:500;position:relative;color:#f8d59e;letter-spacing:-.042em}
+.ornament{position:absolute;top:18%;left:calc(100% + .095em);width:.7em;color:#f9d491;filter:drop-shadow(0 0 7px #ffd88555)}
+.lead{font-size:clamp(16px,min(1.33vw,2.35svh),24px);color:var(--soft);letter-spacing:.001em;font-weight:450;line-height:1.55}
+.controls{grid-column:1;grid-row:2;align-self:start;margin-top:clamp(18px,3.3svh,38px);z-index:2}
+form{width:min(36.2vw,602px)}
+.questionField,.search{border:1px solid #d2d5e85e;background:linear-gradient(105deg,rgba(163,176,218,.09),rgba(142,154,222,.06)),rgba(11,19,51,.6);display:flex;align-items:center;border-radius:16px;min-height:clamp(60px,7.5svh,78px);padding:0 20px;gap:13px;transition:border-color .2s}
+.questionField:focus-within,.search:focus-within,textarea:focus,select:focus{outline:0;border-color:#e9c38b;box-shadow:0 0 0 3px #f3cb881a}
+.questionField>.icon{width:22px;height:22px;color:#eac793}
+input:not([type=file]):not([type=checkbox]){min-width:0;flex:1;width:100%;height:48px;font-size:clamp(15px,1.11vw,18px);padding:0;outline:0}
+::placeholder{color:var(--hint);opacity:1}
+#ideas{gap:0;color:var(--gold);font-size:clamp(13px,1vw,16px);font-weight:550;white-space:nowrap;margin-right:-6px;padding-right:5px}
+#ideas:before{content:"";height:23px;width:1px;background:var(--edge);margin-right:15px}
+#ideas .icon{margin-right:7px;width:18px;height:18px}
+#ideas:hover{color:var(--white)}
+.options,.actionRow,.tools,.qTools{display:flex;align-items:center;gap:15px}
+.options{margin-top:clamp(16px,2.5svh,27px)}
+.primary,.outline,select{border-radius:100px;min-height:52px;padding:11px 24px;font-size:15px;border:1px solid transparent;text-align:center}
+.primary{color:#19152c;font-weight:750;background:linear-gradient(112deg,#f4cd91,#ffe9bc 44%,#f4ce96);border-color:#ffe6b7;box-shadow:inset 0 1px 1px #fff6df99,0 5px 27px #ecb36b21}
+.primary:hover{box-shadow:inset 0 1px 1px white,0 0 33px #edc68450;transform:translateY(-2px);background:#ffdfab}
+.outline{background:rgba(21,28,62,.45);border-color:#efd5a88c;color:#ffe4b8}
+.outline:hover{background:#ffd99b15;border-color:var(--gold)}
+.options button{min-height:clamp(59px,7.4svh,78px);padding:10px 8px;font-size:clamp(16px,min(1.25vw,2.2svh),21px);gap:11px;white-space:nowrap}
+.options .primary{flex:1.4}
+.options .outline{flex:1}
+.options .icon{height:1.32em;width:1.32em}
+.options .primary .icon{width:1.48em;height:1.48em}
+.deckView{grid-row:1/3;grid-column:2;width:var(--unit);height:var(--unit);position:relative;align-self:center;justify-self:center;left:4.2%}
+.scene{width:100%;height:100%;position:relative;display:grid;place-items:center;isolation:isolate}
+.scene:before{content:"";inset:-9%;position:absolute;z-index:-2;background:radial-gradient(ellipse at center,#ffe5b040 2%,#ffcb7c26 33%,#9187ff16 55%,transparent 69%)}
+.orbit{position:absolute;width:108%;height:108%;top:-4%;left:-4%;color:#ffd698;pointer-events:none}
+#fan{position:absolute;inset:10% 3% 8%;width:94%;height:82%;border-radius:38%;perspective:1500px;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.back{display:block;aspect-ratio:2/3;height:78%;position:absolute;border-radius:5.6% / 3.75%;background:linear-gradient(117deg,#fff7de,#cda068 15%,#ffe5b8 30%,#fff6db 52%,#cc9c5b 76%,#ffe1aa 95%);padding:clamp(2px,.2vw,4px);box-shadow:0 1px 0 #c9a175,0 3px 0 -1px #8d6253,1px 4px 0 -1px #ddbe8b,0 18px 35px -7px #02041799,0 8px 25px #08092259;transition:transform .65s cubic-bezier(.2,.78,.17,1),filter .5s;pointer-events:none;will-change:transform;overflow:hidden}
+.back>span{display:block;background:url("pearl.webp") center/100% 100% no-repeat;width:100%;height:100%;border-radius:5% / 3.33%;box-shadow:inset 0 0 3px #6947224a;position:relative;overflow:hidden}
+.back>span:before{content:"";position:absolute;inset:2% 3%;border-radius:4% / 2.66%;border:1px solid #ffedc6cf;box-shadow:0 0 2px #784a257a}
+.back>span:after{content:"";position:absolute;inset:0;background:linear-gradient(108deg,transparent 20%,#fffada4a,transparent 76%);transform:translateX(-150%)}
+.left{--pose:translate(-48%,9%) rotate(-17deg) scale(.915);--reach:translate(-57%,7%) rotate(-21deg) scale(.932)}
+.right{--pose:translate(48%,9%) rotate(17deg) scale(.915);--reach:translate(57%,7%) rotate(21deg) scale(.932)}
+.left,.right{filter:brightness(.88) saturate(.87)}
+.front{--pose:translateY(-2%);--reach:translateY(-5%) scale(1.02);box-shadow:0 1px #c9a175,0 3px #8d6253,0 4px #ddbe8b,0 17px 44px -6px #0b072794,0 0 18px 1px #14132a56}
+.back{transform:var(--pose)}
+@media (hover:hover){
+ #fan:hover .back{transform:var(--reach);filter:none}
+ #fan:hover .front>span:after{animation:gleam 1s ease-out}
+}
+@keyframes gleam{to{transform:translateX(150%)}}
+.glow{pointer-events:none;background:#fff;margin:0;width:1%;box-shadow:0 0 8px 4px #fff4be,0 0 25px 10px #ffa64485;animation:glow 4s ease-in-out infinite}
+.glow:before,.glow:after{content:"";position:absolute;left:-320%;top:37%;width:740%;height:20%;background:linear-gradient(90deg,transparent,#fff8d8,transparent)}
+.glow:after{transform:rotate(90deg) scaleX(1.35)}
+.glow.a{top:21%;left:28.27%}
+.glow.b{right:20.4%;bottom:23%;animation-delay:-2s}
+@keyframes glow{0%,100%{opacity:.4;transform:scale(.74)}50%{opacity:.94;transform:scale(1)}}
+.deckInfo{position:absolute;top:101.4%;width:100%;display:flex;justify-content:center;align-items:center;gap:20px;color:#f3eefb;text-shadow:0 2px 5px #060d2e,0 0 13px #060b20;font-size:clamp(14px,1.12vw,18px);font-weight:550}
+.deckInfo:before{content:"";position:absolute;inset:-22px 18%;z-index:-1;background:radial-gradient(ellipse,#080e34c9,transparent 70%);pointer-events:none}
+.deckInfo button{font-size:inherit;font-weight:600;gap:10px;text-shadow:inherit}
+.deckInfo{white-space:nowrap;left:50%;transform:translateX(-50%);min-width:min(265px,88vw)}
+.deckInfo .icon{width:20px;color:var(--gold)}
+.diamond{background:var(--gold);width:5px;height:5px;transform:rotate(45deg)}
+#fan.busy{cursor:wait}
+#fan.mixing .back{animation:mix .8s cubic-bezier(.44,0,.2,1)}
+#fan.mixing .right{animation-delay:.07s}
+#fan.mixing .front{animation-delay:.13s}
+@keyframes mix{0%,100%{transform:var(--pose)}35%{transform:translate(0,0) rotate(-5deg) scale(.92)}67%{transform:var(--reach)}}
+#fan.drawing .front{transform:translateY(-5%) rotateY(89deg) scale(1.05);transition:transform .38s ease-in}
+#fan.drawing .left,#fan.drawing .right{transform:scale(.86);opacity:.2;transition:transform .38s,opacity .38s}
+/* Открытая карта */
+#reading{align-items:center;grid-template-columns:48% 47%;gap:5%;padding:32px 0 50px;max-width:1420px}
+body:has(#reading:not([hidden])) .sky:after{content:"";position:absolute;inset:0;background:linear-gradient(108deg,transparent 12%,#080d2580 62%,#0b102eaa)}
+.artArea{display:flex;flex-direction:column;align-items:center;position:relative;min-width:0;gap:15px}
+.artArea:before{content:"";position:absolute;width:min(100%,67svh);aspect-ratio:1;top:46%;left:50%;transform:translate(-50%,-50%);z-index:-1;border-radius:50%;border:1px solid #f4d4976e;outline:2px dotted #f4d49766;outline-offset:12px;background:radial-gradient(closest-side,#ffd89966,transparent)}
+.artwork{max-width:100%;min-height:0;display:block;position:relative;cursor:zoom-in;border-radius:15px;box-shadow:0 0 0 2px #ffe2ae,0 15px 54px #0007}
+.artwork img{display:block;border-radius:inherit;max-width:100%;max-height:min(63svh,760px);width:auto;height:auto}
+#reading.multiple .artwork img{max-height:min(55svh,700px)}
+.artwork span{position:absolute;bottom:14px;right:14px;border-radius:50%;width:40px;height:40px;display:grid;place-items:center;background:#080e2699;color:white;border:1px solid #ffffff61;opacity:0;transition:opacity .2s}
+.artwork:hover span,.artwork:focus-visible span{opacity:1}
+.artwork.reveal{animation:reveal .57s cubic-bezier(.16,.7,.2,1)}
+@keyframes reveal{from{transform:perspective(1100px) rotateY(-86deg) scale(.92);opacity:.1}to{transform:perspective(1100px) rotateY(0);opacity:1}}
+.thumbs{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.thumbs button{min-width:44px;min-height:44px;padding:3px;border:1px solid transparent;border-radius:9px}
+.thumbs img{height:clamp(58px,9svh,88px);width:auto;display:block;border-radius:6px}
+.thumbs button[aria-pressed=true],.thumbs button:hover{border-color:var(--gold);background:#ffe6bf1c}
+#thumbnails{margin-top:4px}
+.observations{align-self:center;position:relative;min-width:0}
+.backButton{margin-bottom:clamp(5px,2.3svh,32px)}
+.subtle{min-height:44px;font-size:15px;color:#efebfa;gap:9px}
+.subtle .icon{width:18px;height:18px;color:var(--gold)}
+#readingTitle{margin:16px 0;font-size:clamp(41px,5.2vw,84px);letter-spacing:-.025em;outline:0;overflow-wrap:anywhere;line-height:1.07}
+#readingTitle.question{font-size:clamp(34px,3.4vw,64px)}
+#readingTitle.long{font-size:clamp(26px,2.4vw,38px)}
+.think{display:flex;align-items:center;justify-content:space-between;gap:14px;color:var(--soft);font-size:clamp(16px,1.3vw,21px);margin:12px 0 22px;min-height:3.15em}
+.think button{color:var(--gold);border:1px solid var(--edge)}
+.think button .icon{width:18px}
+.think button:hover{background:var(--tint)}
+.actionRow{margin:16px 0 10px;gap:12px}
+.actionRow button{padding:12px 10px;flex:1 0 auto}
+#again{color:#ffdfb1}
+#again:hover{color:#fff}
+textarea{display:block;width:100%;padding:15px 18px;border-radius:16px;border:1px solid #dee0f064;color:#fcf9ff;background:#0c123999;line-height:1.55;resize:vertical;min-height:84px;max-height:55svh;font-weight:450;font-size:16px}
+/* Окна, справка, дневник и вопросы */
+dialog{--pad:clamp(20px,3vw,38px);color:inherit;outline:0}
+dialog::backdrop{background:#030720ab;backdrop-filter:blur(9px)}
+dialog[open]{animation:appear .23s ease-out}
+@keyframes appear{from{opacity:0;transform:translateY(9px)}}
+.sheet{background:radial-gradient(ellipse at top right,#303759 0,transparent 60%),linear-gradient(120deg,#191f43,#111835);width:min(665px,94vw);border:1px solid #f8d8a752;border-radius:26px;padding:0;box-shadow:0 24px 110px #05051c8c;overflow:hidden;max-height:min(90svh,1050px)}
+.sheet[open]{display:flex;flex-direction:column}
+.sheet header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(var(--pad)*.72) var(--pad);border-bottom:1px solid #ecdbc031}
+.sheet .close.iconBtn{border:1px solid var(--edge);margin-right:-7px}
+.sheet h2{font-size:clamp(31px,3.1vw,42px);letter-spacing:-.02em;line-height:1.1}
+.sheet h3{font-size:clamp(26px,2.2vw,33px);margin-bottom:18px;text-wrap:initial;overflow-wrap:anywhere}
+.sheet .scroll{padding:24px var(--pad) var(--pad);overflow:auto;overscroll-behavior:contain;max-height:100%;scrollbar-width:thin}
+.sheet .introText{font-size:16px;line-height:1.65;margin:0 0 21px;color:var(--soft)}
+.tools,.qTools{flex-wrap:wrap;gap:10px 16px}
+.tools{justify-content:space-between}
+.sheet .primary,.sheet .outline,.sheet select{padding:11px 19px;min-height:48px;font-size:14px}
+.sheet label:not(.sr-only){display:flex;align-items:center;gap:8px;color:var(--soft);font-size:14px;margin:12px 0 9px}
+.sheet .check{cursor:pointer}
+.check input{width:19px;height:19px;accent-color:#f9ce92}
+.sheet textarea+.tools,.sheet .check+.tools{margin-top:22px}
+#question{font-size:clamp(15px,1.11vw,18px);flex:1;min-width:0;min-height:26px;max-height:8em;resize:none;line-height:1.47;color:inherit;background:none;border:0;outline:none;box-shadow:none;padding:0;overflow:auto;display:block;margin:12px 0;font-weight:500;border-radius:0}
+#share .scroll{padding-top:18px;padding-bottom:23px}
+#share header{padding-top:18px;padding-bottom:18px}
+#share .introText{margin-bottom:10px;font-size:15px}
+#share .small{margin-top:6px;margin-bottom:9px}
+#share .check+.tools{margin-top:15px}
+@media(max-height:800px){#share #prompt{height:138px;min-height:100px}}
+@media(max-width:800px){#question{font-size:16px}}
+#prompt{font-size:15px;min-height:135px;max-height:40svh}
+#copyStatus:empty{display:none}
+.small,.date{font-size:14px;color:#c3c9e2;line-height:1.5;margin:12px 0 16px}
+#copyStatus{color:var(--gold);margin-bottom:0}
+.qTools{gap:12px}
+select{border-color:var(--edge);border-radius:12px;flex:1 1 auto;min-width:0;text-align:left;max-width:100%;background:#171f43;color:var(--white)}
+.search{min-height:50px;border-radius:13px;padding:0 15px;border-color:var(--edge);color:#d4d7eb}
+.sheet .search{margin:16px 0}
+.list button,.item{display:flex;width:100%;justify-content:space-between;gap:20px;padding:16px 6px;font-size:16px;line-height:1.5;text-align:left;white-space:normal;font-weight:500;border-bottom:1px solid #ffffff21}
+.list button .icon,.item>.icon{color:var(--gold);width:18px;height:18px}
+.list button:hover,.item:hover{color:var(--gold);background:#f0ce9510}
+#moreQ{margin:20px auto 0;display:flex;color:var(--gold)}
+#chapters{margin-bottom:25px}
+details{border-bottom:1px solid #f6f0ff24}
+summary{display:flex;gap:20px;align-items:center;justify-content:space-between;cursor:pointer;list-style:none;color:#ffe2b7;font-size:17px;padding:17px 0;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary .icon{width:18px}
+details[open] summary .icon{transform:rotate(180deg)}
+details p{font-size:15.5px;line-height:1.7;margin:0 0 19px;color:#e6e7fa}
+#journal .tools{border-bottom:1px solid var(--edge);padding-bottom:6px}
+.item{gap:14px}
+.item img{width:55px;height:78px;border-radius:7px;object-fit:contain}
+.item span{flex:1;min-width:0}
+.item strong,.item small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+.item small,.item .date{color:#bfc5dd;font-size:13px}
+.item strong{margin:4px 0}
+#entryDate{margin-top:0}
+#entryPics{gap:16px;margin:14px auto 20px}
+#entryPics img{max-width:22vw;height:auto;max-height:170px}
+.empty{text-align:center;margin:28px auto 8px;color:var(--hint);max-width:390px;line-height:1.65}
+.empty .icon{display:block;margin:0 auto 15px;color:var(--gold);width:32px;height:32px}
+.danger,.danger .icon{color:#ffbdbc}
+#confirm{width:min(495px,94vw)}
+#viewer{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;padding:16px;border:none;background:#04071dac;overflow:hidden;margin:0}
+#viewer::backdrop{background:rgba(4,7,22,.94)}
+#viewer[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.viewerTop,.switch{display:flex;align-items:center;gap:16px;z-index:1}
+.viewerTop{align-self:end;position:absolute;top:max(16px,env(safe-area-inset-top));right:18px}
+#viewer .big{min-height:0;max-width:100%;display:flex;align-items:center;justify-content:center}
+.big img{display:block;width:auto;height:auto;max-height:calc(100dvh - 32px);max-width:calc(100vw - 32px);border-radius:10px;box-shadow:0 0 0 1px #ffe7b98c}
+#viewer:has(.switch:not([hidden])) .big img{max-height:calc(100dvh - 94px)}
+#viewer .circle{background:#101733e6}
+#toast{color:#fff5de;text-align:center;position:fixed;bottom:max(24px,env(safe-area-inset-bottom));z-index:20;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;padding:12px 21px;background:#19203ff7;box-shadow:0 6px 36px #0004;border:1px solid #edc99769;border-radius:14px;font-size:15px;pointer-events:none}
+/* Узкие и низкие окна */
+h1{line-height:1.015;letter-spacing:-.034em;margin-top:.22em;margin-bottom:.24em}
+h1 em{letter-spacing:-.025em}
+@media(min-width:1700px){.deckView{left:2%}.layout{--unit:min(43vw,72svh,795px)}}
+@media(max-width:1170px){
+ .top,.layout,#reading{width:90%}
+ .layout{--fs:min(8.15vw,12.2svh);--unit:min(46vw,70svh)}
+ form{width:100%}
+ .deckView{left:3%}
+ .options,.actionRow{gap:10px}
+ .questionField{padding:0 17px;gap:9px}
+ nav{gap:24px}
+ .actionRow button{font-size:14px}
+}
+@media(max-width:970px){
+ .top{width:93%;grid-template-columns:auto 1fr auto}
+ .brand{font-size:21px;gap:7px}
+ .brand img{width:39px}
+ nav{gap:20px;justify-self:center}
+ nav button{font-size:13px;gap:7px}
+ nav .icon{width:18px}
+ .utilities{gap:7px}
+ .lead{font-size:15px}
+ .eyebrow{letter-spacing:.17em;gap:11px}
+ .sunline{width:39px}
+ .options button{font-size:15px;gap:7px;min-height:54px}
+ .layout{--unit:min(45.5vw,68svh)}
+ #ideas span{display:none}
+ .actionRow{flex-wrap:wrap}
+ .actionRow button{padding:12px 8px}
+ .deckInfo{gap:14px}
+}
+@media(min-width:801px) and (max-height:640px){
+ :root{--head:68px}
+ .layout{--fs:min(7.6vw,12svh);--unit:min(44vw,67svh);padding:16px 0 66px}
+ .controls,.options{margin-top:14px}
+ .options button,.questionField{min-height:49px}
+ #reading{padding-top:18px}
+ .deckInfo{top:100%}
+ .lead{font-size:15px}
+ .backButton{margin:0}
+}
+@media(max-width:800px){
+ :root{--head:114px}
+ .top{width:91%;grid-template-columns:1fr auto;grid-template-rows:61px 53px}
+ .brand{gap:9px;font-size:22px}
+ .brand img{width:42px}
+ .utilities{gap:8px}
+ nav{grid-row:2;grid-column:1/3;width:min(100%,450px);justify-content:space-between;gap:7px}
+ nav button{font-size:13px;min-height:48px;gap:7px}
+ nav .icon{width:17px;height:17px}
+ nav button.current:after{bottom:3px}
+ nav button.current:before{bottom:.5px}
+ .sky{background-size:100% 100%,auto 100%;background-position:center,67% bottom}
+ .sky:after{content:"";position:absolute;inset:0;background:linear-gradient(#080d298c,transparent 60%,#0d123e70 76%,#10163168)}
+ .layout{--unit:clamp(231px,min(86vw,42svh),505px);--fs:clamp(50px,min(14vw,6.9svh),82px);width:min(91%,550px);grid-template-columns:100%;grid-template-rows:auto auto auto;justify-items:center;text-align:center;gap:0;padding:22px 0 max(28px,env(safe-area-inset-bottom))}
+ .intro{grid-column:1;grid-row:1;width:100%}
+ .eyebrow{justify-content:center;font-size:10px;letter-spacing:.19em;gap:10px}
+ .sunline{width:25px}
+ .eyebrow:after{content:"";width:25px;height:1px;background:linear-gradient(90deg,#ffdea1,#ebc37d55)}
+ .sunline:before{width:5px;height:5px;top:-2px}
+ h1{font-size:var(--fs);margin:.16em 0 .2em;line-height:1.08}
+ h1 em{margin-left:-.12em}
+ .ornament{width:.56em;top:27%;left:103%}
+ .lead{font-size:clamp(14px,3.4vw,17px);text-wrap:balance}
+ .deckView{grid-column:1;grid-row:2;left:auto;margin:17px auto 53px}
+ .controls{grid-row:3;grid-column:1;width:100%;margin-top:0}
+ .deckInfo{top:99%;gap:16px;font-size:14px}
+ .deckInfo button{gap:8px}
+ .deckInfo .icon{width:18px}
+ .deckInfo:before{inset:-15px -25px;background:radial-gradient(ellipse,#040d30db,transparent 69%)}
+ .options{margin-top:14px;gap:11px}
+ .options button{min-height:54px}
+ .options .outline{background:#101333bb;border-color:#efd9b7c9}
+ .questionField{min-height:55px;background:#101634cb;border-color:#cacbe77a}
+ input:not([type=file]):not([type=checkbox]){font-size:16px}
+ #ideas span{display:inline}
+ .actionRow button{min-height:50px}
+ #reading{width:min(91%,580px);grid-template-columns:minmax(0,1fr);gap:12px;padding:70px 0 38px;align-content:start}
+ .artArea{position:relative;gap:10px}
+ .artwork img{max-height:min(54svh,610px)}
+ #reading.multiple .artwork img{max-height:44svh}
+ .artArea:before{width:min(83%,48svh)}
+ .artwork span{opacity:1;bottom:8px;right:8px;width:34px;height:34px}
+ .artwork span svg{width:17px}
+ #zoomHint{display:none}
+ .observations{text-align:center;position:static}
+ .backButton{position:absolute;top:7px;left:0}
+ #readingLabel{margin-top:17px}
+ #readingTitle{margin:10px 0 8px}
+ #readingTitle.question{font-size:33px}
+ #readingTitle.long{font-size:25px}
+ .think{text-align:left;margin:10px auto 18px}
+ .actionRow{margin-top:14px}
+ #reading textarea{background:#0a1031cc}
+ .sheet{border-radius:19px;margin:auto}
+ .sheet header{padding-top:18px;padding-bottom:18px}
+ .sheet input,.sheet select,.sheet textarea,#prompt{font-size:16px}
+ .sheet .tools{gap:10px}
+ .sheet .scroll{padding-top:18px}
+ .sheet .introText{font-size:15px}
+ .sheet .tools .primary{flex-grow:1}
+ #entryPics{gap:8px}
+ #viewer .viewerTop{position:static;align-self:end}
+ .big img{max-height:calc(100dvh - 104px)}
+ #viewer:has(.switch:not([hidden])) .big img{max-height:calc(100dvh - 158px)}
+}
+@media (max-width:460px){
+ #ideas span{display:none}
+ .questionField{gap:11px}
+ #ideas{font-size:14px}
+ .qTools select{width:100%}
+ .qTools button{width:100%}
+ .sheet .subtle{font-size:14px}
+ #share .tools .subtle{margin:auto}
+ .sharePics{justify-content:center}
+ #sharePics img{height:58px}
+ .actionRow button{font-size:14px;gap:6px}
+}
+@media (max-height:790px) and (max-width:800px){
+ :root{--head:102px}
+ .top{grid-template-rows:55px 47px}
+ .layout{--unit:clamp(202px,min(78vw,39svh),340px);--fs:clamp(43px,6.8svh,55px);padding:14px 0 max(15px,env(safe-area-inset-bottom))}
+ .deckView{margin:12px 0 47px}
+ .options{margin-top:10px}
+ .options button,.questionField{min-height:50px}
+}
+@media(max-width:370px){
+ .top,.layout,#reading{width:93%}
+ .brand{font-size:19px}
+ nav button{font-size:12px;gap:5px}
+ .options{gap:8px}
+ .options button{font-size:14px;gap:6px}
+ #ideas:before{margin-right:9px}
+ .lead{font-size:13px}
+ .actionRow{display:grid;grid-template-columns:1fr}
+ .sheet .tools{justify-content:center}
+}
+@media(max-width:800px) and (orientation:landscape) and (min-width:600px) and (max-height:500px){
+ :root{--head:62px}
+ .top{display:flex;justify-content:space-between}
+ nav{width:auto;gap:18px}
+ nav button .icon{display:none}
+ .brand{font-size:17px}
+ .brand img{width:34px}
+ .layout{width:92%;max-width:none;--fs:6.6vw;--unit:36vw;grid-template-columns:50% 50%;grid-template-rows:auto auto;padding:18px 0 53px;text-align:left}
+ .eyebrow{justify-content:start;font-size:9px}
+ .lead{font-size:13px}
+ .controls{grid-row:2;grid-column:1;margin-top:15px}
+ .deckView{grid-row:1/3;grid-column:2;margin:0}
+ #ideas span{display:none}
+ .options button{font-size:13px}
+ .deckInfo{font-size:12px}
+ #reading{width:90%;grid-template-columns:40% minmax(0,1fr);gap:6%}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+#frame{overflow-x:clip}
+@media(max-width:800px) and (orientation:portrait){
+ .layout{--unit:clamp(216px,min(85vw,78svh - 344px),485px);padding-top:16px;padding-bottom:max(19px,env(safe-area-inset-bottom))}
+ .deckView{margin:12px auto 49px}
+ .deckInfo{top:98%}
+ .deckInfo:before{background:radial-gradient(ellipse,#040d30e6 0%,#040d3091 42%,transparent 70%)}
+ .lead{text-shadow:0 1px 6px #040c27}
+}
+@media(max-width:800px) and (orientation:portrait) and (max-height:735px){
+ .layout{--fs:min(8.8vw,38px);--unit:clamp(187px,min(76vw,100svh - 420px),325px);padding-top:13px;padding-bottom:14px}
+ h1 br{display:none}
+ h1 em{margin-left:.2em}
+ h1{font-size:var(--fs);margin:9px 0;line-height:1.1}
+ .ornament{display:none}
+ .deckView{margin-top:14px}
+}
+@media(max-width:360px) and (max-height:610px){
+ .layout{padding:11px 0 14px;--unit:181px}
+ .intro .eyebrow{display:none}
+ .deckView{margin:6px auto 44px}
+ .deckInfo{font-size:13px}
+ #question{margin:9px 0}
+ .questionField>.icon{display:none}
+}
+@media(min-width:600px) and (orientation:landscape) and (max-height:485px){
+ :root{--head:58px}
+ .top{height:var(--head)}
+ .layout{--unit:min(40vw,66svh);--fs:min(5.95vw,12svh);padding:12px 0 53px}
+ .lead{font-size:13px}
+ .controls{margin-top:9px}
+ h1{margin-top:.09em;margin-bottom:.18em}
+ .deckInfo{top:98%}
+ .layout .options{margin-top:8px}
+ .options button,.questionField{min-height:45px}
+ #question{margin:8px 0;font-size:14px}
+}
+
+#paper{max-width:450px;text-align:center;padding:20px 22px 44px;margin:auto}
+#paper h1{font-size:46px;line-height:1;margin:12px 0 24px}
+#paper h1 br{display:inline}
+#paper h1 em{color:var(--gold);margin-left:0}
+#paper p{color:var(--soft);font-size:16px;line-height:1.5;margin:16px auto}
+#paper details{background:#0b102e70;border:1px solid #efca8e6b;border-radius:18px;margin:10px 0;padding:0 8px}
+#paper summary{color:var(--gold);font-size:17px;padding:14px;cursor:pointer}
+#paper details div{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:0 0 10px}
+#paper a{color:white;background:#fff1;border:1px solid #fff4;padding:12px 0;border-radius:12px;text-decoration:none;min-height:44px}
+#paper a:focus,#paper a:hover{background:var(--gold);color:var(--ink)}
+#paper .single{display:none}
+#paper .single:target{position:fixed;inset:0;display:flex;flex-flow:column;align-items:center;justify-content:center;overflow:auto;color:var(--gold);padding:20px 14px max(18px,env(safe-area-inset-bottom));background:#080d25f7;z-index:100}
+#paper .single b{font-weight:500;letter-spacing:1.1px;font-size:14px;margin-bottom:15px}
+#paper .single:target div{width:100%;max-width:720px;min-height:120px;flex:1;background:var(--picture) center/contain no-repeat}
+#paper .single p{font-size:17px;max-width:440px}
+#paper .single a{background:var(--gold);color:var(--ink);font-weight:650;padding:12px 38px;border-radius:50px}
+#paper a:target{border-color:var(--gold);color:var(--gold);scroll-margin-top:33vh}
+dialog:not([open]){display:none}
+</style>
+</head>
+<body data-telegram>
+  <div class="sky" aria-hidden="true"><div id="stars"></div></div>
+  <section id="paper"><h1>Жемчужина<br><em>Афродиты</em></h1><p>Задайте себе вопрос и интуитивно выберите номер от 1 до 150.</p><details open><summary>Карты 1 – 50</summary><div><a id="num1" href="#card1">1</a><a id="num2" href="#card2">2</a><a id="num3" href="#card3">3</a><a id="num4" href="#card4">4</a><a id="num5" href="#card5">5</a><a id="num6" href="#card6">6</a><a id="num7" href="#card7">7</a><a id="num8" href="#card8">8</a><a id="num9" href="#card9">9</a><a id="num10" href="#card10">10</a><a id="num11" href="#card11">11</a><a id="num12" href="#card12">12</a><a id="num13" href="#card13">13</a><a id="num14" href="#card14">14</a><a id="num15" href="#card15">15</a><a id="num16" href="#card16">16</a><a id="num17" href="#card17">17</a><a id="num18" href="#card18">18</a><a id="num19" href="#card19">19</a><a id="num20" href="#card20">20</a><a id="num21" href="#card21">21</a><a id="num22" href="#card22">22</a><a id="num23" href="#card23">23</a><a id="num24" href="#card24">24</a><a id="num25" href="#card25">25</a><a id="num26" href="#card26">26</a><a id="num27" href="#card27">27</a><a id="num28" href="#card28">28</a><a id="num29" href="#card29">29</a><a id="num30" href="#card30">30</a><a id="num31" href="#card31">31</a><a id="num32" href="#card32">32</a><a id="num33" href="#card33">33</a><a id="num34" href="#card34">34</a><a id="num35" href="#card35">35</a><a id="num36" href="#card36">36</a><a id="num37" href="#card37">37</a><a id="num38" href="#card38">38</a><a id="num39" href="#card39">39</a><a id="num40" href="#card40">40</a><a id="num41" href="#card41">41</a><a id="num42" href="#card42">42</a><a id="num43" href="#card43">43</a><a id="num44" href="#card44">44</a><a id="num45" href="#card45">45</a><a id="num46" href="#card46">46</a><a id="num47" href="#card47">47</a><a id="num48" href="#card48">48</a><a id="num49" href="#card49">49</a><a id="num50" href="#card50">50</a></div></details><details><summary>Карты 51 – 100</summary><div><a id="num51" href="#card51">51</a><a id="num52" href="#card52">52</a><a id="num53" href="#card53">53</a><a id="num54" href="#card54">54</a><a id="num55" href="#card55">55</a><a id="num56" href="#card56">56</a><a id="num57" href="#card57">57</a><a id="num58" href="#card58">58</a><a id="num59" href="#card59">59</a><a id="num60" href="#card60">60</a><a id="num61" href="#card61">61</a><a id="num62" href="#card62">62</a><a id="num63" href="#card63">63</a><a id="num64" href="#card64">64</a><a id="num65" href="#card65">65</a><a id="num66" href="#card66">66</a><a id="num67" href="#card67">67</a><a id="num68" href="#card68">68</a><a id="num69" href="#card69">69</a><a id="num70" href="#card70">70</a><a id="num71" href="#card71">71</a><a id="num72" href="#card72">72</a><a id="num73" href="#card73">73</a><a id="num74" href="#card74">74</a><a id="num75" href="#card75">75</a><a id="num76" href="#card76">76</a><a id="num77" href="#card77">77</a><a id="num78" href="#card78">78</a><a id="num79" href="#card79">79</a><a id="num80" href="#card80">80</a><a id="num81" href="#card81">81</a><a id="num82" href="#card82">82</a><a id="num83" href="#card83">83</a><a id="num84" href="#card84">84</a><a id="num85" href="#card85">85</a><a id="num86" href="#card86">86</a><a id="num87" href="#card87">87</a><a id="num88" href="#card88">88</a><a id="num89" href="#card89">89</a><a id="num90" href="#card90">90</a><a id="num91" href="#card91">91</a><a id="num92" href="#card92">92</a><a id="num93" href="#card93">93</a><a id="num94" href="#card94">94</a><a id="num95" href="#card95">95</a><a id="num96" href="#card96">96</a><a id="num97" href="#card97">97</a><a id="num98" href="#card98">98</a><a id="num99" href="#card99">99</a><a id="num100" href="#card100">100</a></div></details><details><summary>Карты 101 – 150</summary><div><a id="num101" href="#card101">101</a><a id="num102" href="#card102">102</a><a id="num103" href="#card103">103</a><a id="num104" href="#card104">104</a><a id="num105" href="#card105">105</a><a id="num106" href="#card106">106</a><a id="num107" href="#card107">107</a><a id="num108" href="#card108">108</a><a id="num109" href="#card109">109</a><a id="num110" href="#card110">110</a><a id="num111" href="#card111">111</a><a id="num112" href="#card112">112</a><a id="num113" href="#card113">113</a><a id="num114" href="#card114">114</a><a id="num115" href="#card115">115</a><a id="num116" href="#card116">116</a><a id="num117" href="#card117">117</a><a id="num118" href="#card118">118</a><a id="num119" href="#card119">119</a><a id="num120" href="#card120">120</a><a id="num121" href="#card121">121</a><a id="num122" href="#card122">122</a><a id="num123" href="#card123">123</a><a id="num124" href="#card124">124</a><a id="num125" href="#card125">125</a><a id="num126" href="#card126">126</a><a id="num127" href="#card127">127</a><a id="num128" href="#card128">128</a><a id="num129" href="#card129">129</a><a id="num130" href="#card130">130</a><a id="num131" href="#card131">131</a><a id="num132" href="#card132">132</a><a id="num133" href="#card133">133</a><a id="num134" href="#card134">134</a><a id="num135" href="#card135">135</a><a id="num136" href="#card136">136</a><a id="num137" href="#card137">137</a><a id="num138" href="#card138">138</a><a id="num139" href="#card139">139</a><a id="num140" href="#card140">140</a><a id="num141" href="#card141">141</a><a id="num142" href="#card142">142</a><a id="num143" href="#card143">143</a><a id="num144" href="#card144">144</a><a id="num145" href="#card145">145</a><a id="num146" href="#card146">146</a><a id="num147" href="#card147">147</a><a id="num148" href="#card148">148</a><a id="num149" href="#card149">149</a><a id="num150" href="#card150">150</a></div></details><section class="single" id="card1"><b>Карта 1 из 150</b><div role="img" aria-label="Белый парус между грозовыми тучами и светлым небом" style="--picture:url(119.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num1">К номерам</a></section><section class="single" id="card2"><b>Карта 2 из 150</b><div role="img" aria-label="Вихрь разноцветных красок вокруг светлой точки" style="--picture:url(058.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num2">К номерам</a></section><section class="single" id="card3"><b>Карта 3 из 150</b><div role="img" aria-label="Человек с жёлтым зонтом идёт по мокрой улице" style="--picture:url(112.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num3">К номерам</a></section><section class="single" id="card4"><b>Карта 4 из 150</b><div role="img" aria-label="Девушка в головном украшении с полумесяцем" style="--picture:url(071.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num4">К номерам</a></section><section class="single" id="card5"><b>Карта 5 из 150</b><div role="img" aria-label="Лисёнок сидит у каменных руин" style="--picture:url(103.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num5">К номерам</a></section><section class="single" id="card6"><b>Карта 6 из 150</b><div role="img" aria-label="Рыжеволосая девушка у цветущей арки" style="--picture:url(072.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num6">К номерам</a></section><section class="single" id="card7"><b>Карта 7 из 150</b><div role="img" aria-label="Спящий оленёнок под цветущим деревом" style="--picture:url(116.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num7">К номерам</a></section><section class="single" id="card8"><b>Карта 8 из 150</b><div role="img" aria-label="Золотая роза в центре зелёного лабиринта" style="--picture:url(030.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num8">К номерам</a></section><section class="single" id="card9"><b>Карта 9 из 150</b><div role="img" aria-label="Виноград, украшения и золотые монеты на столе" style="--picture:url(045.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num9">К номерам</a></section><section class="single" id="card10"><b>Карта 10 из 150</b><div role="img" aria-label="Женщина смотрит из-за кулис на пустую освещённую сцену" style="--picture:url(034.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num10">К номерам</a></section><section class="single" id="card11"><b>Карта 11 из 150</b><div role="img" aria-label="Лицо женщины между осколками, сквозь них проходит свет" style="--picture:url(026.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num11">К номерам</a></section><section class="single" id="card12"><b>Карта 12 из 150</b><div role="img" aria-label="Женщина сидит у залитого дождём окна" style="--picture:url(037.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num12">К номерам</a></section><section class="single" id="card13"><b>Карта 13 из 150</b><div role="img" aria-label="Портрет женщины в свете из окна" style="--picture:url(140.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num13">К номерам</a></section><section class="single" id="card14"><b>Карта 14 из 150</b><div role="img" aria-label="Огонь на берегу лесного озера под луной" style="--picture:url(095.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num14">К номерам</a></section><section class="single" id="card15"><b>Карта 15 из 150</b><div role="img" aria-label="Белый змей над водой в лунном свете, вокруг лилии" style="--picture:url(002.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num15">К номерам</a></section><section class="single" id="card16"><b>Карта 16 из 150</b><div role="img" aria-label="Профиль рыжеволосой женщины у каменных руин" style="--picture:url(076.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num16">К номерам</a></section><section class="single" id="card17"><b>Карта 17 из 150</b><div role="img" aria-label="Олень с ветвистыми рогами в освещённом лесу" style="--picture:url(003.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num17">К номерам</a></section><section class="single" id="card18"><b>Карта 18 из 150</b><div role="img" aria-label="Белая птица вылетает из открытой клетки" style="--picture:url(067.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num18">К номерам</a></section><section class="single" id="card19"><b>Карта 19 из 150</b><div role="img" aria-label="Костёр в горной долине под звёздным небом" style="--picture:url(087.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num19">К номерам</a></section><section class="single" id="card20"><b>Карта 20 из 150</b><div role="img" aria-label="Всадница на фоне заходящего солнца" style="--picture:url(049.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num20">К номерам</a></section><section class="single" id="card21"><b>Карта 21 из 150</b><div role="img" aria-label="Женщина сидит в позе лотоса перед луной" style="--picture:url(018.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num21">К номерам</a></section><section class="single" id="card22"><b>Карта 22 из 150</b><div role="img" aria-label="Женщина у окна в офисе с видом на город" style="--picture:url(040.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num22">К номерам</a></section><section class="single" id="card23"><b>Карта 23 из 150</b><div role="img" aria-label="Девушка и кот у окна с чашкой на подоконнике" style="--picture:url(131.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num23">К номерам</a></section><section class="single" id="card24"><b>Карта 24 из 150</b><div role="img" aria-label="Пожилая женщина у огня на фоне гор" style="--picture:url(078.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num24">К номерам</a></section><section class="single" id="card25"><b>Карта 25 из 150</b><div role="img" aria-label="Женщина протягивает ладонь перед светящимся даром" style="--picture:url(035.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num25">К номерам</a></section><section class="single" id="card26"><b>Карта 26 из 150</b><div role="img" aria-label="Северное сияние над снежными горами" style="--picture:url(093.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num26">К номерам</a></section><section class="single" id="card27"><b>Карта 27 из 150</b><div role="img" aria-label="Девушка с распущенными волосами среди полевых цветов" style="--picture:url(082.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num27">К номерам</a></section><section class="single" id="card28"><b>Карта 28 из 150</b><div role="img" aria-label="Руки держат чашку с золотыми прожилками на месте трещин" style="--picture:url(065.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num28">К номерам</a></section><section class="single" id="card29"><b>Карта 29 из 150</b><div role="img" aria-label="Разрозненные осколки зеркала отражают пейзаж" style="--picture:url(121.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num29">К номерам</a></section><section class="single" id="card30"><b>Карта 30 из 150</b><div role="img" aria-label="Девочка сидит, закрыв лицо, вокруг неё стоят люди" style="--picture:url(027.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num30">К номерам</a></section><section class="single" id="card31"><b>Карта 31 из 150</b><div role="img" aria-label="Залитая солнцем мастерская художницы, стол у окна" style="--picture:url(134.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num31">К номерам</a></section><section class="single" id="card32"><b>Карта 32 из 150</b><div role="img" aria-label="Рыжая лиса сидит среди деревьев в тумане" style="--picture:url(013.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num32">К номерам</a></section><section class="single" id="card33"><b>Карта 33 из 150</b><div role="img" aria-label="Девушка у окна в лучах утреннего солнца" style="--picture:url(144.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num33">К номерам</a></section><section class="single" id="card34"><b>Карта 34 из 150</b><div role="img" aria-label="Белая сова с золотистыми глазами под луной" style="--picture:url(008.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num34">К номерам</a></section><section class="single" id="card35"><b>Карта 35 из 150</b><div role="img" aria-label="Лесной родник между камнями в золотом свете" style="--picture:url(099.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num35">К номерам</a></section><section class="single" id="card36"><b>Карта 36 из 150</b><div role="img" aria-label="Цветные потоки закручиваются к сияющему центру" style="--picture:url(117.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num36">К номерам</a></section><section class="single" id="card37"><b>Карта 37 из 150</b><div role="img" aria-label="Чёрная пантера среди тёмных листьев" style="--picture:url(011.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num37">К номерам</a></section><section class="single" id="card38"><b>Карта 38 из 150</b><div role="img" aria-label="Молния над горной долиной и освещёнными окнами домов" style="--picture:url(089.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num38">К номерам</a></section><section class="single" id="card39"><b>Карта 39 из 150</b><div role="img" aria-label="Рыжеволосая девушка с букетом полевых цветов" style="--picture:url(081.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num39">К номерам</a></section><section class="single" id="card40"><b>Карта 40 из 150</b><div role="img" aria-label="Открытый сундук с монетами под деревом" style="--picture:url(051.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num40">К номерам</a></section><section class="single" id="card41"><b>Карта 41 из 150</b><div role="img" aria-label="Женщина на развилке в свете заката" style="--picture:url(043.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num41">К номерам</a></section><section class="single" id="card42"><b>Карта 42 из 150</b><div role="img" aria-label="Маяк над морскими волнами в лунную ночь" style="--picture:url(092.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num42">К номерам</a></section><section class="single" id="card43"><b>Карта 43 из 150</b><div role="img" aria-label="Белая сова на ветке на фоне большой луны" style="--picture:url(014.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num43">К номерам</a></section><section class="single" id="card44"><b>Карта 44 из 150</b><div role="img" aria-label="Женский портрет с украшениями в форме месяца" style="--picture:url(069.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num44">К номерам</a></section><section class="single" id="card45"><b>Карта 45 из 150</b><div role="img" aria-label="Дракон с длинной шеей над водой в свете рассвета" style="--picture:url(010.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num45">К номерам</a></section><section class="single" id="card46"><b>Карта 46 из 150</b><div role="img" aria-label="Белая птица летит над облаками на рассвете" style="--picture:url(120.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num46">К номерам</a></section><section class="single" id="card47"><b>Карта 47 из 150</b><div role="img" aria-label="Женщина в светлом костюме за столом в офисе" style="--picture:url(048.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num47">К номерам</a></section><section class="single" id="card48"><b>Карта 48 из 150</b><div role="img" aria-label="Цветущие деревья у озера в лунном свете" style="--picture:url(090.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num48">К номерам</a></section><section class="single" id="card49"><b>Карта 49 из 150</b><div role="img" aria-label="Кот на солнечном подоконнике рядом с лавандой" style="--picture:url(139.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num49">К номерам</a></section><section class="single" id="card50"><b>Карта 50 из 150</b><div role="img" aria-label="Женщина сидит на деревянном причале у тихого озера" style="--picture:url(127.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num50">К номерам</a></section><section class="single" id="card51"><b>Карта 51 из 150</b><div role="img" aria-label="Лиса у ручья в лесу" style="--picture:url(054.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num51">К номерам</a></section><section class="single" id="card52"><b>Карта 52 из 150</b><div role="img" aria-label="Зелёный дракон на фоне заката" style="--picture:url(016.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num52">К номерам</a></section><section class="single" id="card53"><b>Карта 53 из 150</b><div role="img" aria-label="Русалка на камне у водопада" style="--picture:url(001.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num53">К номерам</a></section><section class="single" id="card54"><b>Карта 54 из 150</b><div role="img" aria-label="Девушка сидит в клетке, оплетённой цветами" style="--picture:url(129.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num54">К номерам</a></section><section class="single" id="card55"><b>Карта 55 из 150</b><div role="img" aria-label="Светящаяся река на дне каньона при луне" style="--picture:url(094.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num55">К номерам</a></section><section class="single" id="card56"><b>Карта 56 из 150</b><div role="img" aria-label="Лестница поднимается сквозь каменную арку к свету" style="--picture:url(122.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num56">К номерам</a></section><section class="single" id="card57"><b>Карта 57 из 150</b><div role="img" aria-label="Лицо женщины в окружении золотистых нитей" style="--picture:url(020.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num57">К номерам</a></section><section class="single" id="card58"><b>Карта 58 из 150</b><div role="img" aria-label="Портрет женщины с волнистыми волосами и украшениями" style="--picture:url(077.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num58">К номерам</a></section><section class="single" id="card59"><b>Карта 59 из 150</b><div role="img" aria-label="Связка старинных ключей у светящейся замочной скважины" style="--picture:url(066.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num59">К номерам</a></section><section class="single" id="card60"><b>Карта 60 из 150</b><div role="img" aria-label="Водопад среди зелени и цветов" style="--picture:url(106.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num60">К номерам</a></section><section class="single" id="card61"><b>Карта 61 из 150</b><div role="img" aria-label="Девочка среди цветущих ветвей" style="--picture:url(083.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num61">К номерам</a></section><section class="single" id="card62"><b>Карта 62 из 150</b><div role="img" aria-label="Извилистая тропа среди гор в утреннем свете" style="--picture:url(104.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num62">К номерам</a></section><section class="single" id="card63"><b>Карта 63 из 150</b><div role="img" aria-label="Волк с поднятой головой в круге лунного света" style="--picture:url(056.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num63">К номерам</a></section><section class="single" id="card64"><b>Карта 64 из 150</b><div role="img" aria-label="Ладони держат золотой шар света" style="--picture:url(101.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num64">К номерам</a></section><section class="single" id="card65"><b>Карта 65 из 150</b><div role="img" aria-label="Мольберт, краски и растения у окна мастерской" style="--picture:url(063.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num65">К номерам</a></section><section class="single" id="card66"><b>Карта 66 из 150</b><div role="img" aria-label="Девушка с рыжими волосами на закате" style="--picture:url(070.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num66">К номерам</a></section><section class="single" id="card67"><b>Карта 67 из 150</b><div role="img" aria-label="Бабочка в паутине между цветами" style="--picture:url(032.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num67">К номерам</a></section><section class="single" id="card68"><b>Карта 68 из 150</b><div role="img" aria-label="Девушка с серьгами в форме месяца и цветами в волосах" style="--picture:url(086.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num68">К номерам</a></section><section class="single" id="card69"><b>Карта 69 из 150</b><div role="img" aria-label="Женщина на развилке среди гор в лучах рассвета" style="--picture:url(135.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num69">К номерам</a></section><section class="single" id="card70"><b>Карта 70 из 150</b><div role="img" aria-label="Серый волк на берегу лесной реки" style="--picture:url(053.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num70">К номерам</a></section><section class="single" id="card71"><b>Карта 71 из 150</b><div role="img" aria-label="Огненная птица с расправленными крыльями" style="--picture:url(009.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num71">К номерам</a></section><section class="single" id="card72"><b>Карта 72 из 150</b><div role="img" aria-label="Девушка за рабочим столом в светлой мастерской" style="--picture:url(125.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num72">К номерам</a></section><section class="single" id="card73"><b>Карта 73 из 150</b><div role="img" aria-label="Сквозь щель между тёмными скалами проникает свет" style="--picture:url(133.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num73">К номерам</a></section><section class="single" id="card74"><b>Карта 74 из 150</b><div role="img" aria-label="Лиса под веткой с осенними листьями" style="--picture:url(007.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num74">К номерам</a></section><section class="single" id="card75"><b>Карта 75 из 150</b><div role="img" aria-label="Луч света падает на кораллы, рыб и морское дно" style="--picture:url(148.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num75">К номерам</a></section><section class="single" id="card76"><b>Карта 76 из 150</b><div role="img" aria-label="Девушка в боксёрских перчатках наносит удар по груше" style="--picture:url(005.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num76">К номерам</a></section><section class="single" id="card77"><b>Карта 77 из 150</b><div role="img" aria-label="Круглый компас на старой карте" style="--picture:url(060.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num77">К номерам</a></section><section class="single" id="card78"><b>Карта 78 из 150</b><div role="img" aria-label="Кристаллы разных цветов на ладони" style="--picture:url(046.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num78">К номерам</a></section><section class="single" id="card79"><b>Карта 79 из 150</b><div role="img" aria-label="Девушка держит руки у головы, к ней наклоняются фигуры" style="--picture:url(025.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num79">К номерам</a></section><section class="single" id="card80"><b>Карта 80 из 150</b><div role="img" aria-label="Слои гор и туман в долине на рассвете" style="--picture:url(115.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num80">К номерам</a></section><section class="single" id="card81"><b>Карта 81 из 150</b><div role="img" aria-label="Девушка бьёт по боксёрской груше" style="--picture:url(019.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num81">К номерам</a></section><section class="single" id="card82"><b>Карта 82 из 150</b><div role="img" aria-label="Яркие рыбы кои в потоке синей воды" style="--picture:url(062.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num82">К номерам</a></section><section class="single" id="card83"><b>Карта 83 из 150</b><div role="img" aria-label="Девушка сидит перед расходящимися тропами" style="--picture:url(138.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num83">К номерам</a></section><section class="single" id="card84"><b>Карта 84 из 150</b><div role="img" aria-label="Большое дерево с открытыми корнями над долиной" style="--picture:url(110.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num84">К номерам</a></section><section class="single" id="card85"><b>Карта 85 из 150</b><div role="img" aria-label="Дерево с раскидистой кроной на рассвете" style="--picture:url(109.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num85">К номерам</a></section><section class="single" id="card86"><b>Карта 86 из 150</b><div role="img" aria-label="Женщина в длинном платье стоит у автомобиля на закате" style="--picture:url(050.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num86">К номерам</a></section><section class="single" id="card87"><b>Карта 87 из 150</b><div role="img" aria-label="Девушка у окна рядом с украшенной ёлкой" style="--picture:url(147.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num87">К номерам</a></section><section class="single" id="card88"><b>Карта 88 из 150</b><div role="img" aria-label="Женщина на распутье, впереди разные пейзажи" style="--picture:url(044.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num88">К номерам</a></section><section class="single" id="card89"><b>Карта 89 из 150</b><div role="img" aria-label="Женщина на берегу озера среди лаванды" style="--picture:url(143.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num89">К номерам</a></section><section class="single" id="card90"><b>Карта 90 из 150</b><div role="img" aria-label="Улыбающаяся женщина среди светлых цветов" style="--picture:url(142.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num90">К номерам</a></section><section class="single" id="card91"><b>Карта 91 из 150</b><div role="img" aria-label="Лохматая корова среди полевых цветов и бабочка" style="--picture:url(059.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num91">К номерам</a></section><section class="single" id="card92"><b>Карта 92 из 150</b><div role="img" aria-label="Портрет девушки с тёмными волосами в цветах" style="--picture:url(085.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num92">К номерам</a></section><section class="single" id="card93"><b>Карта 93 из 150</b><div role="img" aria-label="Руки со следами крови сжимают стебли красных роз" style="--picture:url(028.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num93">К номерам</a></section><section class="single" id="card94"><b>Карта 94 из 150</b><div role="img" aria-label="Могучее дерево над светящейся расщелиной" style="--picture:url(118.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num94">К номерам</a></section><section class="single" id="card95"><b>Карта 95 из 150</b><div role="img" aria-label="Кот у окна, за стеклом идёт дождь" style="--picture:url(100.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num95">К номерам</a></section><section class="single" id="card96"><b>Карта 96 из 150</b><div role="img" aria-label="Портрет девушки в украшениях с полумесяцем" style="--picture:url(080.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num96">К номерам</a></section><section class="single" id="card97"><b>Карта 97 из 150</b><div role="img" aria-label="Женщина в мастерской, вокруг неё несколько разных картин" style="--picture:url(038.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num97">К номерам</a></section><section class="single" id="card98"><b>Карта 98 из 150</b><div role="img" aria-label="Гнездо со светящимися яйцами на цветущей ветке" style="--picture:url(105.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num98">К номерам</a></section><section class="single" id="card99"><b>Карта 99 из 150</b><div role="img" aria-label="Девушка сидит на солнечной террасе среди цветов" style="--picture:url(074.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num99">К номерам</a></section><section class="single" id="card100"><b>Карта 100 из 150</b><div role="img" aria-label="Маяк на скале и волны в лучах солнца" style="--picture:url(061.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num100">К номерам</a></section><section class="single" id="card101"><b>Карта 101 из 150</b><div role="img" aria-label="Белый единорог в цветущей долине" style="--picture:url(012.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num101">К номерам</a></section><section class="single" id="card102"><b>Карта 102 из 150</b><div role="img" aria-label="Разноцветные прозрачные ленты вокруг светящегося центра" style="--picture:url(097.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num102">К номерам</a></section><section class="single" id="card103"><b>Карта 103 из 150</b><div role="img" aria-label="Девушка с цветами в волосах среди зелени" style="--picture:url(079.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num103">К номерам</a></section><section class="single" id="card104"><b>Карта 104 из 150</b><div role="img" aria-label="Парусник движется по воде навстречу золотому свету" style="--picture:url(111.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num104">К номерам</a></section><section class="single" id="card105"><b>Карта 105 из 150</b><div role="img" aria-label="Девушка с лунным кулоном среди белых цветов" style="--picture:url(084.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num105">К номерам</a></section><section class="single" id="card106"><b>Карта 106 из 150</b><div role="img" aria-label="Деревянная хижина у воды на закате" style="--picture:url(108.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num106">К номерам</a></section><section class="single" id="card107"><b>Карта 107 из 150</b><div role="img" aria-label="Девушка медитирует в горах на рассвете" style="--picture:url(006.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num107">К номерам</a></section><section class="single" id="card108"><b>Карта 108 из 150</b><div role="img" aria-label="Человек с большой ношей на спине у светлой арки" style="--picture:url(036.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num108">К номерам</a></section><section class="single" id="card109"><b>Карта 109 из 150</b><div role="img" aria-label="Женщина под треснувшим прозрачным куполом" style="--picture:url(033.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num109">К номерам</a></section><section class="single" id="card110"><b>Карта 110 из 150</b><div role="img" aria-label="Песочные часы в окружении лепестков" style="--picture:url(113.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num110">К номерам</a></section><section class="single" id="card111"><b>Карта 111 из 150</b><div role="img" aria-label="Женщина у прилавка на старинном рынке" style="--picture:url(047.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num111">К номерам</a></section><section class="single" id="card112"><b>Карта 112 из 150</b><div role="img" aria-label="Женщина с лавандой на фоне большой луны" style="--picture:url(073.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num112">К номерам</a></section><section class="single" id="card113"><b>Карта 113 из 150</b><div role="img" aria-label="Девушка на морском утёсе, ветер развевает платье" style="--picture:url(123.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num113">К номерам</a></section><section class="single" id="card114"><b>Карта 114 из 150</b><div role="img" aria-label="Женщина смотрит на долину и восходящее солнце" style="--picture:url(130.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num114">К номерам</a></section><section class="single" id="card115"><b>Карта 115 из 150</b><div role="img" aria-label="Девочка перед высокой тёмной фигурой в короне" style="--picture:url(031.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num115">К номерам</a></section><section class="single" id="card116"><b>Карта 116 из 150</b><div role="img" aria-label="Луна и звёзды отражаются в горном озере" style="--picture:url(091.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num116">К номерам</a></section><section class="single" id="card117"><b>Карта 117 из 150</b><div role="img" aria-label="Люди за праздничным столом в саду под гирляндами" style="--picture:url(145.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num117">К номерам</a></section><section class="single" id="card118"><b>Карта 118 из 150</b><div role="img" aria-label="Кит плывёт в синем океане под лучами света" style="--picture:url(149.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num118">К номерам</a></section><section class="single" id="card119"><b>Карта 119 из 150</b><div role="img" aria-label="Крупный портрет девушки в мягком свете" style="--picture:url(136.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num119">К номерам</a></section><section class="single" id="card120"><b>Карта 120 из 150</b><div role="img" aria-label="Женщина у машины под дождём" style="--picture:url(042.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num120">К номерам</a></section><section class="single" id="card121"><b>Карта 121 из 150</b><div role="img" aria-label="Женщина тянется в сторону на фоне гор" style="--picture:url(017.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num121">К номерам</a></section><section class="single" id="card122"><b>Карта 122 из 150</b><div role="img" aria-label="Каменная арка, за ней видны свет и дорога" style="--picture:url(114.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num122">К номерам</a></section><section class="single" id="card123"><b>Карта 123 из 150</b><div role="img" aria-label="Девушка с закрытыми глазами среди нежных цветов" style="--picture:url(023.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num123">К номерам</a></section><section class="single" id="card124"><b>Карта 124 из 150</b><div role="img" aria-label="Портрет молодого мужчины с котом на фоне книг" style="--picture:url(141.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num124">К номерам</a></section><section class="single" id="card125"><b>Карта 125 из 150</b><div role="img" aria-label="Две ладони держат землю с зелёным ростком" style="--picture:url(107.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num125">К номерам</a></section><section class="single" id="card126"><b>Карта 126 из 150</b><div role="img" aria-label="Белая чаша с золотыми швами в окружении цветов" style="--picture:url(057.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num126">К номерам</a></section><section class="single" id="card127"><b>Карта 127 из 150</b><div role="img" aria-label="Девушка читает рядом с котом у дождливого окна" style="--picture:url(137.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num127">К номерам</a></section><section class="single" id="card128"><b>Карта 128 из 150</b><div role="img" aria-label="Тропинка в туманном лесу в лучах солнца" style="--picture:url(098.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num128">К номерам</a></section><section class="single" id="card129"><b>Карта 129 из 150</b><div role="img" aria-label="Клубок разноцветных нитей в лучах света" style="--picture:url(068.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num129">К номерам</a></section><section class="single" id="card130"><b>Карта 130 из 150</b><div role="img" aria-label="Женщина у окна со следами дождя" style="--picture:url(021.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num130">К номерам</a></section><section class="single" id="card131"><b>Карта 131 из 150</b><div role="img" aria-label="Земля среди звёзд на фоне космоса" style="--picture:url(150.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num131">К номерам</a></section><section class="single" id="card132"><b>Карта 132 из 150</b><div role="img" aria-label="Седовласая женщина среди лаванды" style="--picture:url(075.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num132">К номерам</a></section><section class="single" id="card133"><b>Карта 133 из 150</b><div role="img" aria-label="Женщина у прилавка в небольшой лавке" style="--picture:url(039.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num133">К номерам</a></section><section class="single" id="card134"><b>Карта 134 из 150</b><div role="img" aria-label="Женщина стоит в дверном проёме, впереди свет" style="--picture:url(124.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num134">К номерам</a></section><section class="single" id="card135"><b>Карта 135 из 150</b><div role="img" aria-label="Смеющаяся женщина с раскинутыми руками среди цветов" style="--picture:url(024.webp)"></div><p>Чего вам здесь не хватает? Что вы добавили бы?</p><a href="#num135">К номерам</a></section><section class="single" id="card136"><b>Карта 136 из 150</b><div role="img" aria-label="Трамвайные пути на мокрой городской улице" style="--picture:url(064.webp)"></div><p>Если бы можно было войти в картину, где бы вы оказались?</p><a href="#num136">К номерам</a></section><section class="single" id="card137"><b>Карта 137 из 150</b><div role="img" aria-label="Белый конь бежит сквозь золотистую дымку" style="--picture:url(004.webp)"></div><p>Что произошло за минуту до этого момента?</p><a href="#num137">К номерам</a></section><section class="single" id="card138"><b>Карта 138 из 150</b><div role="img" aria-label="Всадница на дороге в лучах рассвета" style="--picture:url(041.webp)"></div><p>Что вы заметили первым? Что в этой детали притягивает взгляд?</p><a href="#num138">К номерам</a></section><section class="single" id="card139"><b>Карта 139 из 150</b><div role="img" aria-label="Огненная птица поднимается над языками пламени" style="--picture:url(015.webp)"></div><p>Какой цвет здесь кажется вам самым важным? С чем он связан?</p><a href="#num139">К номерам</a></section><section class="single" id="card140"><b>Карта 140 из 150</b><div role="img" aria-label="Две тропинки расходятся в лесу" style="--picture:url(126.webp)"></div><p>Если изменить всего одну деталь, какой она будет?</p><a href="#num140">К номерам</a></section><section class="single" id="card141"><b>Карта 141 из 150</b><div role="img" aria-label="Белый голубь с расправленными крыльями над горами" style="--picture:url(055.webp)"></div><p>Что вам хочется приблизить, а что отодвинуть?</p><a href="#num141">К номерам</a></section><section class="single" id="card142"><b>Карта 142 из 150</b><div role="img" aria-label="Человек у костра среди дюн под звёздами" style="--picture:url(088.webp)"></div><p>Что в этом образе похоже на вашу жизнь сейчас?</p><a href="#num142">К номерам</a></section><section class="single" id="card143"><b>Карта 143 из 150</b><div role="img" aria-label="Извилистая сверкающая река между горами ночью" style="--picture:url(096.webp)"></div><p>Какое название вы дали бы этой картине прямо сейчас?</p><a href="#num143">К номерам</a></section><section class="single" id="card144"><b>Карта 144 из 150</b><div role="img" aria-label="Небольшой дом под светящимся куполом" style="--picture:url(102.webp)"></div><p>Какую часть этой истории хочется продолжить?</p><a href="#num144">К номерам</a></section><section class="single" id="card145"><b>Карта 145 из 150</b><div role="img" aria-label="Две рыбы кои плывут по кругу среди лотосов" style="--picture:url(052.webp)"></div><p>Какое чувство вызывает у вас этот образ?</p><a href="#num145">К номерам</a></section><section class="single" id="card146"><b>Карта 146 из 150</b><div role="img" aria-label="Девушка отдыхает на деревянной террасе у озера" style="--picture:url(132.webp)"></div><p>Если бы у этой картины был голос, что бы вы услышали?</p><a href="#num146">К номерам</a></section><section class="single" id="card147"><b>Карта 147 из 150</b><div role="img" aria-label="Женщина идёт по тропинке среди высоких золотых трав" style="--picture:url(128.webp)"></div><p>Что вы хотите взять с собой из этой встречи?</p><a href="#num147">К номерам</a></section><section class="single" id="card148"><b>Карта 148 из 150</b><div role="img" aria-label="Девушка держит перед собой две театральные маски" style="--picture:url(029.webp)"></div><p>Какой звук можно было бы услышать в этой сцене?</p><a href="#num148">К номерам</a></section><section class="single" id="card149"><b>Карта 149 из 150</b><div role="img" aria-label="Крупный план кричащей женщины, вокруг красные мазки" style="--picture:url(022.webp)"></div><p>Что может стать опорой в этой картине?</p><a href="#num149">К номерам</a></section><section class="single" id="card150"><b>Карта 150 из 150</b><div role="img" aria-label="Разноцветный фейерверк над городской площадью" style="--picture:url(146.webp)"></div><p>Как меняется ваше ощущение, если посмотреть на задний план?</p><a href="#num150">К номерам</a></section></section>
+  <div id="frame" hidden>
+    <header class="top">
+      <a href="#practice" class="brand" aria-label="Афродита, к началу"><img src="shell.svg" alt="" width="54" height="54"><span>Афродита</span></a>
+      <nav aria-label="Разделы">
+        <button class="current" id="navMain" aria-current="page"><i data-i="cards"></i>Практика</button>
+        <button id="navJournal"><i data-i="journal"></i>Дневник</button>
+        <button id="navGuide"><i data-i="book"></i>Как работать</button>
+      </nav>
+      <div class="utilities">
+        <button id="offline" aria-label="Офлайн"><span id="offlineIcon"><i data-i="download"></i></span><span id="offlineText">Офлайн</span></button>
+        <button id="sound" class="circle" title="Включить шум моря" aria-label="Шум моря" aria-pressed="false"><i data-i="muted"></i></button>
+        <button id="wide" class="circle" aria-label="На весь экран" title="На весь экран"><i data-i="expand"></i></button>
+      </div>
+    </header>
+    <main id="practice" tabindex="-1">
+      <section id="start" class="layout" aria-labelledby="title">
+        <div class="intro">
+          <div class="eyebrow"><span class="sunline"></span>Метафорические карты</div>
+          <h1 id="title">Жемчужина<br><em>Афродиты<svg class="ornament" viewBox="0 0 75 65" aria-hidden="true"><use href="#starsSign"/></svg></em></h1>
+          <p class="lead">Задайте вопрос или доверьтесь интуиции.</p>
+        </div>
+        <div class="controls">
+          <form id="ask">
+            <div class="questionField">
+              <label class="sr-only" for="question">Ваш вопрос, можно оставить пустым</label>
+              <i data-i="feather"></i>
+              <textarea id="question" rows="1" placeholder="Ваш вопрос…" autocomplete="off" maxlength="400" enterkeyhint="go"></textarea>
+              <button id="ideas" type="button" title="Открыть подборку вопросов"><i data-i="bulb"></i>Идеи<span>&nbsp;вопросов</span></button>
+            </div>
+            <div class="options">
+              <button class="primary" id="draw" type="submit"><i data-i="magic"></i>Вытянуть карту</button>
+              <button id="trio" type="button" class="outline"><i data-i="trio"></i>Три карты</button>
+            </div>
+          </form>
+        </div>
+        <div class="deckView">
+          <div class="scene" id="scene">
+            <svg class="orbit" aria-hidden="true" viewBox="-350 -350 700 700" fill="none"></svg>
+            <button id="fan" aria-label="Вытянуть карту из колоды" title="Вытянуть карту">
+              <span class="back left"><span></span></span>
+              <span class="back right"><span></span></span>
+              <span class="back front"><span></span></span>
+            </button>
+            <span class="glow a" aria-hidden="true"></span><span class="glow b" aria-hidden="true"></span>
+          </div>
+          <div class="deckInfo"><button id="mix"><i data-i="shuffle"></i>Перемешать</button><span class="diamond"></span><span id="deckCount"></span></div>
+        </div>
+      </section>
+      <section id="reading" hidden aria-label="Результат практики">
+        <div class="artArea">
+          <button class="artwork" id="viewArt" aria-label="Рассмотреть карту крупно"><img id="art" alt=""><span><i data-i="zoom"></i></span></button>
+          <div id="thumbnails" class="thumbs" aria-label="Карты этой практики"></div>
+          <button id="zoomHint" class="subtle"><i data-i="expand"></i>Рассмотреть карту</button>
+        </div>
+        <div class="observations">
+          <button class="backButton subtle" id="goHome"><i data-i="back"></i>К началу</button>
+          <div class="eyebrow" id="readingLabel"><span class="sunline"></span><span></span></div>
+          <h2 id="readingTitle" tabindex="-1"></h2>
+          <div class="think"><span id="reflection" aria-live="polite"></span><button id="nextReflection" class="iconBtn" title="Другой вопрос для размышления" aria-label="Другой вопрос для размышления"><i data-i="refresh"></i></button></div>
+          <label for="note" class="sr-only">Мои мысли и чувства</label>
+          <textarea id="note" rows="3" maxlength="6000" autocomplete="off" placeholder="Мои мысли и чувства…"></textarea>
+          <div class="actionRow">
+            <button class="primary" id="save"><i data-i="journal"></i><span>В дневник</span></button>
+            <button class="outline" id="chat"><i data-i="chat"></i>Обсудить с ChatGPT</button>
+          </div>
+          <button id="again" class="subtle"><i data-i="cards"></i><span>Вытянуть ещё одну</span></button>
+        </div>
+      </section>
+    </main>
+    
+  </div>
+
+  <dialog id="offlineSheet" class="sheet" aria-labelledby="offlineTitle"><header><h2 id="offlineTitle">Колода офлайн</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header><div class="scroll"><p id="connection" role="status">Можно вытягивать карты сразу.</p><progress hidden id="allCards" aria-label="Сохранено карт" value="0" max="150"></progress><p id="available">Для работы без связи загрузите колоду целиком. Понадобится около 20 МБ.</p><button id="retry" class="primary">Загрузить всю колоду</button><p id="localHint">Если браузер не сохранит файлы для следующего запуска, оставьте вкладку открытой. Для общения с ChatGPT нужен интернет.</p></div></dialog>
+  <dialog id="questions" aria-labelledby="qTitle" class="sheet">
+    <header><h2 id="qTitle">Идеи вопросов</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header>
+    <div class="scroll">
+      <p class="introText">Выберите вопрос и измените его под себя. В розыгрыше участвует вся колода.</p>
+      <div class="qTools">
+        <label class="sr-only" for="topic">Тема вопроса</label>
+        <select id="topic"></select>
+        <button id="randomQ" class="outline"><i data-i="shuffle"></i>Случайный</button>
+      </div>
+      <label class="search"><i data-i="search"></i><input id="find" type="search" aria-label="Поиск по вопросам" placeholder="Найти вопрос…" maxlength="70" autocomplete="off"></label>
+      <div id="qList" class="list"></div>
+      <button id="moreQ" class="subtle">Показать ещё<i data-i="down"></i></button>
+    </div>
+  </dialog>
+
+  <dialog id="guide" aria-labelledby="guideTitle" class="sheet">
+    <header><h2 id="guideTitle">Как работать с картами</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header>
+    <div class="scroll">
+      <p class="introText">«Жемчужина Афродиты» — колода для личной практики. Один и тот же образ в разные дни может вызвать совсем разные чувства. Начните с того, что заметите сегодня.</p>
+      <div id="chapters"></div>
+      <button class="outline" id="downloadGuide"><i data-i="download"></i>Скачать руководство и вопросы</button>
+    </div>
+  </dialog>
+
+  <dialog id="journal" aria-labelledby="journalTitle" class="sheet">
+    <header><h2 id="journalTitle">Мой дневник</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header>
+    <div class="scroll">
+      <p class="introText" id="where">Записи хранятся только в этом браузере на устройстве. Если вы пользовались другим адресом, скачайте копию дневника там и загрузите её здесь.</p>
+      <div class="tools"><button id="export" class="subtle"><i data-i="download"></i>Скачать копию</button><button id="import" class="subtle"><i data-i="upload"></i>Загрузить копию</button><input type="file" id="loadFile" accept=".json,application/json" hidden></div>
+      <div id="entries"></div>
+    </div>
+  </dialog>
+
+  <dialog id="entry" aria-labelledby="entryTitle" class="sheet">
+    <header><h2 id="entryTitle">Запись в дневнике</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header>
+    <div class="scroll">
+      <p class="date" id="entryDate"></p>
+      <h3 id="entryQuestion"></h3>
+      <div id="entryPics" class="thumbs"></div>
+      <label for="entryNote">Моя запись</label>
+      <textarea rows="5" id="entryNote" maxlength="6000" autocomplete="off"></textarea>
+      <div class="tools"><button class="primary" id="editSave">Сохранить</button><button class="outline" id="entryChat"><i data-i="chat"></i>ChatGPT</button><button class="subtle danger" id="delete"><i data-i="trash"></i>Удалить</button></div>
+    </div>
+  </dialog>
+
+  <dialog id="share" aria-labelledby="shareTitle" class="sheet">
+    <header><h2 id="shareTitle">Обсудить с ChatGPT</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header>
+    <div class="scroll">
+      <p class="introText">Скопируйте текст. Вы сами решаете, когда открыть ChatGPT и что отправить.</p>
+      <div class="sharePics tools"><div id="sharePics" class="thumbs"></div><button id="photo" class="subtle"><i data-i="download"></i><span>Скачать карту</span></button></div>
+      <p class="small">Описание уже в тексте. При желании прикрепите скачанное изображение.</p>
+      <label for="prompt">Текст для чата</label>
+      <textarea id="prompt" rows="7" spellcheck="false"></textarea>
+      <label id="includeBox" class="check"><input type="checkbox" id="include">Добавить мои заметки к тексту</label>
+      <div class="tools"><button id="copy" class="primary"><i data-i="copy"></i>Скопировать текст</button></div>
+      <p id="copyStatus" class="small" role="status"></p>
+    </div>
+  </dialog>
+
+  <dialog id="viewer" aria-label="Полный размер карты">
+    <div class="viewerTop"><button class="circle" id="downloadOne" aria-label="Скачать эту карту" title="Скачать эту карту"><i data-i="download"></i></button><button class="circle close" aria-label="Закрыть"><i data-i="close"></i></button></div>
+    <div class="big"><img id="fullImage" alt=""></div>
+    <div class="switch"><button class="circle" id="prev" aria-label="Предыдущая карта"><i data-i="back"></i></button><span id="counter" aria-live="polite"></span><button class="circle" id="next" aria-label="Следующая карта"><i data-i="forward"></i></button></div>
+  </dialog>
+
+  <dialog id="confirm" class="sheet" aria-labelledby="checkTitle">
+    <header><h2 id="checkTitle">Оставить запись?</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header>
+    <div class="scroll"><p id="checkBody" class="introText"></p><div class="tools"><button class="primary" id="approve">Продолжить</button><button class="outline close">Отмена</button></div></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <svg aria-hidden="true" width="0" height="0" class="defs">
+    <defs>
+      <path id="spark" d="M0 -16Q1.45 -1.8 11 0Q1.45 1.8 0 16Q-1.45 1.8 -11 0Q-1.45 -1.8 0 -16Z" fill="currentColor"/>
+      <g id="starsSign"><use href="#spark" transform="translate(31 30) scale(1.16)"/><use href="#spark" transform="translate(54 12) scale(.47)"/><use href="#spark" transform="translate(49 48) scale(.35)"/></g>
+    </defs>
+  </svg>
+  <script>
+// Тексты можно редактировать в обычном редакторе, сохраняя кавычки и запятые.
+const SETTINGS = {
+  brand: "Афродита",
+  title: ["Жемчужина","Афродиты"],
+  lead: "Задайте вопрос или доверьтесь интуиции.",
+  chatStart: "Помоги мне исследовать мои ассоциации с метафорическими картами. Говори по-русски, спокойно и просто. Задавай по одному короткому вопросу и жди моего ответа. Начни с того, что привлекло моё внимание. Опирайся на мои слова, оставь смысл образов за мной. Обойдись без предсказаний, диагнозов и готовых толкований. В конце помоги сформулировать мою мысль и один небольшой шаг.",
+  prompts: [
+    "Что вы заметили первым? Что в этой детали притягивает взгляд?",
+    "Какое чувство вызывает у вас этот образ?",
+    "Если бы можно было войти в картину, где бы вы оказались?",
+    "Какое название вы дали бы этой картине прямо сейчас?",
+    "Как меняется ваше ощущение, если посмотреть на задний план?",
+    "Что вам хочется приблизить, а что отодвинуть?",
+    "Какой звук можно было бы услышать в этой сцене?",
+    "Какой цвет здесь кажется вам самым важным? С чем он связан?",
+    "Если бы у этой картины был голос, что бы вы услышали?",
+    "Что произошло за минуту до этого момента?",
+    "Какую часть этой истории хочется продолжить?",
+    "Чего вам здесь не хватает? Что вы добавили бы?",
+    "Что в этом образе похоже на вашу жизнь сейчас?",
+    "Что может стать опорой в этой картине?",
+    "Если изменить всего одну деталь, какой она будет?",
+    "Что вы хотите взять с собой из этой встречи?"
+  ],
+  three: [
+    ["Сейчас", "Какая деталь больше всего напоминает то, что происходит с вами сейчас?"],
+    ["Опора", "На что в этой картине вам хочется опереться? Где найти это в жизни?"],
+    ["Шаг", "Какое небольшое действие подсказывает вам этот образ?"]
+  ],
+  guide: [
+    ["С чего начать",
+      "Найдите несколько спокойных минут. Устройтесь поудобнее, почувствуйте опору под ногами. Если хочется, включите шум моря кнопкой с динамиком.",
+      "Можно просто посмотреть на изображение, придумать по нему историю, порисовать или сделать запись в дневнике. Карту объединяет с вашим вопросом то, что вы в ней заметите."],
+    ["Как сформулировать вопрос",
+      "Выберите одну ситуацию. Вспомните конкретный момент и спросите себя, что вам хочется в нём понять. Начать можно со слов «Что я чувствую, когда…», «Чего мне хочется…» или «Что поможет мне…».",
+      "Например, за мыслью «Надо ли мне менять работу?» могут стоять совсем разные вопросы. «Что меня утомляет в нынешней работе?» или «Чем я хочу заниматься чаще?» Выберите тот, который вам ближе.",
+      "В поле на главном экране напишите свой вопрос или откройте «Идеи вопросов». Там можно выбрать тему, найти слово или получить случайный вопрос. Тема влияет только на список вопросов. Все карты лежат в одной колоде."],
+    ["Практика с одной картой",
+      "Нажмите на рубашку с жемчужиной или на «Вытянуть карту». Можно оставить поле вопроса пустым. При нажатии на рисунок он откроется крупно.",
+      "Сначала назовите три детали, которые видите. Затем прислушайтесь к своей реакции. Например, вы видите лодку и думаете о свободе. Что в вашей жизни сейчас напоминает это чувство? А если тот же образ навевает одиночество, побудьте с этой мыслью.",
+      "Рядом с рисунком есть вопрос для размышления. Круговые стрелки заменят его, оставив ту же карту. В конце запишите одну мысль, которую хочется сохранить."],
+    ["Практика с тремя картами",
+      "Нажмите «Три карты». Рассмотрите каждую по очереди, выбирая миниатюры слева направо. Первую попробуйте связать со своим состоянием, вторую с возможной опорой, третью с ближайшим шагом.",
+      "Теперь взгляните на все три изображения вместе. Какие цвета, предметы или движения повторяются? Что меняется от первого к последнему? Если вам ближе другая история, запишите её. Заметка общая для всех трёх карт."],
+    ["Если ничего не откликается",
+      "Остановитесь на самом простом. Что здесь светлее всего? Где проходит граница между теплом и холодом? Придумайте подпись из одного слова. Иногда этого достаточно.",
+      "Если образ вызывает неприятные чувства, можно закрыть его, оглядеться вокруг и сделать паузу. Вы сами выбираете, когда закончить практику."],
+    ["Интуиция и творчество",
+      "Представьте, что за краем рисунка есть ещё часть истории. Нарисуйте её или напишите несколько предложений от первого лица. В конце перечитайте текст и отметьте слово, которое удивило вас.",
+      "Для короткой медитации выберите один цвет или символ. Спокойно посмотрите на него, переведите взгляд на окружающие предметы, а затем вернитесь к карте. Что изменилось?"],
+    ["Как устроена колода",
+      "Акварельная раковина с жемчужиной объединяет все карты. За ней встречаются люди, пейзажи, города, мифические существа, животные и знакомые вещи. У изображений нет подписей с готовыми значениями.",
+      "Колода перемешивается автоматически. Каждая карта выпадает один раз за круг. Кнопка «Перемешать» меняет порядок оставшихся карт. Когда все карты открыты, начинается новый круг."],
+    ["Как сохранить запись",
+      "Напишите о своих впечатлениях и нажмите «В дневник». Можно сохранить и одну только карту с вопросом. Чтобы дополнить запись, откройте «Дневник», выберите её и после правок нажмите «Сохранить».",
+      "Записи хранятся на устройстве в том браузере, где вы их создали. Другие пользователи того же профиля также могут их прочитать. Перед переносом или заменой сайта выберите «Дневник» → «Скачать копию». Храните её у себя. В новой версии используйте «Загрузить копию»."],
+    ["Как обсудить карту с ChatGPT",
+      "Нажмите «Обсудить с ChatGPT». Вы увидите вопрос и краткое описание того, что изображено. Можно поправить текст и отдельно добавить свои заметки. Если хотите показать саму иллюстрацию, сначала скачайте её.",
+      "Нажмите «Скопировать текст». Вы сможете открыть ChatGPT по отдельной ссылке, когда захотите. Вставьте текст в поле чата, при желании прикрепите файл карты и отправьте сообщение самостоятельно. На компьютере для вставки нажмите Ctrl + V или ⌘ + V. На телефоне удерживайте поле и выберите «Вставить».",
+      "Для работы без связи нажмите «Офлайн» и загрузите все карты. В этом разделе появится сообщение, где они сохранены. Для самого разговора в ChatGPT нужен интернет."]
+  ]
+};
+
+;
+// Пары «имя файла без .webp, описание для озвучивания и ChatGPT». Номера сохраняют связь с дневником.
+const CARDS = [
+  ["001","Русалка на камне у водопада"],
+  ["002","Белый змей над водой в лунном свете, вокруг лилии"],
+  ["003","Олень с ветвистыми рогами в освещённом лесу"],
+  ["004","Белый конь бежит сквозь золотистую дымку"],
+  ["005","Девушка в боксёрских перчатках наносит удар по груше"],
+  ["006","Девушка медитирует в горах на рассвете"],
+  ["007","Лиса под веткой с осенними листьями"],
+  ["008","Белая сова с золотистыми глазами под луной"],
+  ["009","Огненная птица с расправленными крыльями"],
+  ["010","Дракон с длинной шеей над водой в свете рассвета"],
+  ["011","Чёрная пантера среди тёмных листьев"],
+  ["012","Белый единорог в цветущей долине"],
+  ["013","Рыжая лиса сидит среди деревьев в тумане"],
+  ["014","Белая сова на ветке на фоне большой луны"],
+  ["015","Огненная птица поднимается над языками пламени"],
+  ["016","Зелёный дракон на фоне заката"],
+  ["017","Женщина тянется в сторону на фоне гор"],
+  ["018","Женщина сидит в позе лотоса перед луной"],
+  ["019","Девушка бьёт по боксёрской груше"],
+  ["020","Лицо женщины в окружении золотистых нитей"],
+  ["021","Женщина у окна со следами дождя"],
+  ["022","Крупный план кричащей женщины, вокруг красные мазки"],
+  ["023","Девушка с закрытыми глазами среди нежных цветов"],
+  ["024","Смеющаяся женщина с раскинутыми руками среди цветов"],
+  ["025","Девушка держит руки у головы, к ней наклоняются фигуры"],
+  ["026","Лицо женщины между осколками, сквозь них проходит свет"],
+  ["027","Девочка сидит, закрыв лицо, вокруг неё стоят люди"],
+  ["028","Руки со следами крови сжимают стебли красных роз"],
+  ["029","Девушка держит перед собой две театральные маски"],
+  ["030","Золотая роза в центре зелёного лабиринта"],
+  ["031","Девочка перед высокой тёмной фигурой в короне"],
+  ["032","Бабочка в паутине между цветами"],
+  ["033","Женщина под треснувшим прозрачным куполом"],
+  ["034","Женщина смотрит из-за кулис на пустую освещённую сцену"],
+  ["035","Женщина протягивает ладонь перед светящимся даром"],
+  ["036","Человек с большой ношей на спине у светлой арки"],
+  ["037","Женщина сидит у залитого дождём окна"],
+  ["038","Женщина в мастерской, вокруг неё несколько разных картин"],
+  ["039","Женщина у прилавка в небольшой лавке"],
+  ["040","Женщина у окна в офисе с видом на город"],
+  ["041","Всадница на дороге в лучах рассвета"],
+  ["042","Женщина у машины под дождём"],
+  ["043","Женщина на развилке в свете заката"],
+  ["044","Женщина на распутье, впереди разные пейзажи"],
+  ["045","Виноград, украшения и золотые монеты на столе"],
+  ["046","Кристаллы разных цветов на ладони"],
+  ["047","Женщина у прилавка на старинном рынке"],
+  ["048","Женщина в светлом костюме за столом в офисе"],
+  ["049","Всадница на фоне заходящего солнца"],
+  ["050","Женщина в длинном платье стоит у автомобиля на закате"],
+  ["051","Открытый сундук с монетами под деревом"],
+  ["052","Две рыбы кои плывут по кругу среди лотосов"],
+  ["053","Серый волк на берегу лесной реки"],
+  ["054","Лиса у ручья в лесу"],
+  ["055","Белый голубь с расправленными крыльями над горами"],
+  ["056","Волк с поднятой головой в круге лунного света"],
+  ["057","Белая чаша с золотыми швами в окружении цветов"],
+  ["058","Вихрь разноцветных красок вокруг светлой точки"],
+  ["059","Лохматая корова среди полевых цветов и бабочка"],
+  ["060","Круглый компас на старой карте"],
+  ["061","Маяк на скале и волны в лучах солнца"],
+  ["062","Яркие рыбы кои в потоке синей воды"],
+  ["063","Мольберт, краски и растения у окна мастерской"],
+  ["064","Трамвайные пути на мокрой городской улице"],
+  ["065","Руки держат чашку с золотыми прожилками на месте трещин"],
+  ["066","Связка старинных ключей у светящейся замочной скважины"],
+  ["067","Белая птица вылетает из открытой клетки"],
+  ["068","Клубок разноцветных нитей в лучах света"],
+  ["069","Женский портрет с украшениями в форме месяца"],
+  ["070","Девушка с рыжими волосами на закате"],
+  ["071","Девушка в головном украшении с полумесяцем"],
+  ["072","Рыжеволосая девушка у цветущей арки"],
+  ["073","Женщина с лавандой на фоне большой луны"],
+  ["074","Девушка сидит на солнечной террасе среди цветов"],
+  ["075","Седовласая женщина среди лаванды"],
+  ["076","Профиль рыжеволосой женщины у каменных руин"],
+  ["077","Портрет женщины с волнистыми волосами и украшениями"],
+  ["078","Пожилая женщина у огня на фоне гор"],
+  ["079","Девушка с цветами в волосах среди зелени"],
+  ["080","Портрет девушки в украшениях с полумесяцем"],
+  ["081","Рыжеволосая девушка с букетом полевых цветов"],
+  ["082","Девушка с распущенными волосами среди полевых цветов"],
+  ["083","Девочка среди цветущих ветвей"],
+  ["084","Девушка с лунным кулоном среди белых цветов"],
+  ["085","Портрет девушки с тёмными волосами в цветах"],
+  ["086","Девушка с серьгами в форме месяца и цветами в волосах"],
+  ["087","Костёр в горной долине под звёздным небом"],
+  ["088","Человек у костра среди дюн под звёздами"],
+  ["089","Молния над горной долиной и освещёнными окнами домов"],
+  ["090","Цветущие деревья у озера в лунном свете"],
+  ["091","Луна и звёзды отражаются в горном озере"],
+  ["092","Маяк над морскими волнами в лунную ночь"],
+  ["093","Северное сияние над снежными горами"],
+  ["094","Светящаяся река на дне каньона при луне"],
+  ["095","Огонь на берегу лесного озера под луной"],
+  ["096","Извилистая сверкающая река между горами ночью"],
+  ["097","Разноцветные прозрачные ленты вокруг светящегося центра"],
+  ["098","Тропинка в туманном лесу в лучах солнца"],
+  ["099","Лесной родник между камнями в золотом свете"],
+  ["100","Кот у окна, за стеклом идёт дождь"],
+  ["101","Ладони держат золотой шар света"],
+  ["102","Небольшой дом под светящимся куполом"],
+  ["103","Лисёнок сидит у каменных руин"],
+  ["104","Извилистая тропа среди гор в утреннем свете"],
+  ["105","Гнездо со светящимися яйцами на цветущей ветке"],
+  ["106","Водопад среди зелени и цветов"],
+  ["107","Две ладони держат землю с зелёным ростком"],
+  ["108","Деревянная хижина у воды на закате"],
+  ["109","Дерево с раскидистой кроной на рассвете"],
+  ["110","Большое дерево с открытыми корнями над долиной"],
+  ["111","Парусник движется по воде навстречу золотому свету"],
+  ["112","Человек с жёлтым зонтом идёт по мокрой улице"],
+  ["113","Песочные часы в окружении лепестков"],
+  ["114","Каменная арка, за ней видны свет и дорога"],
+  ["115","Слои гор и туман в долине на рассвете"],
+  ["116","Спящий оленёнок под цветущим деревом"],
+  ["117","Цветные потоки закручиваются к сияющему центру"],
+  ["118","Могучее дерево над светящейся расщелиной"],
+  ["119","Белый парус между грозовыми тучами и светлым небом"],
+  ["120","Белая птица летит над облаками на рассвете"],
+  ["121","Разрозненные осколки зеркала отражают пейзаж"],
+  ["122","Лестница поднимается сквозь каменную арку к свету"],
+  ["123","Девушка на морском утёсе, ветер развевает платье"],
+  ["124","Женщина стоит в дверном проёме, впереди свет"],
+  ["125","Девушка за рабочим столом в светлой мастерской"],
+  ["126","Две тропинки расходятся в лесу"],
+  ["127","Женщина сидит на деревянном причале у тихого озера"],
+  ["128","Женщина идёт по тропинке среди высоких золотых трав"],
+  ["129","Девушка сидит в клетке, оплетённой цветами"],
+  ["130","Женщина смотрит на долину и восходящее солнце"],
+  ["131","Девушка и кот у окна с чашкой на подоконнике"],
+  ["132","Девушка отдыхает на деревянной террасе у озера"],
+  ["133","Сквозь щель между тёмными скалами проникает свет"],
+  ["134","Залитая солнцем мастерская художницы, стол у окна"],
+  ["135","Женщина на развилке среди гор в лучах рассвета"],
+  ["136","Крупный портрет девушки в мягком свете"],
+  ["137","Девушка читает рядом с котом у дождливого окна"],
+  ["138","Девушка сидит перед расходящимися тропами"],
+  ["139","Кот на солнечном подоконнике рядом с лавандой"],
+  ["140","Портрет женщины в свете из окна"],
+  ["141","Портрет молодого мужчины с котом на фоне книг"],
+  ["142","Улыбающаяся женщина среди светлых цветов"],
+  ["143","Женщина на берегу озера среди лаванды"],
+  ["144","Девушка у окна в лучах утреннего солнца"],
+  ["145","Люди за праздничным столом в саду под гирляндами"],
+  ["146","Разноцветный фейерверк над городской площадью"],
+  ["147","Девушка у окна рядом с украшенной ёлкой"],
+  ["148","Луч света падает на кораллы, рыб и морское дно"],
+  ["149","Кит плывёт в синем океане под лучами света"],
+  ["150","Земля среди звёзд на фоне космоса"]
+];
+
+;
+// Подсказки к запросу. Темы никогда не фильтруют колоду.
+const QUESTIONS = {
+  "Самопознание": [
+    "Что мне хочется понять о себе сегодня?",
+    "В какие моменты я чувствую себя на своём месте?",
+    "Что я замечаю в себе, когда никто не смотрит?",
+    "Какая моя черта удивляет даже меня?",
+    "В какой роли я провожу больше времени, чем хочется?",
+    "Что хочется делать просто потому, что мне это нравится?",
+    "Какая часть моего дня лучше всего меня описывает?",
+    "О чём я давно хочу сказать вслух?",
+    "Когда мне легко быть искренней с собой?",
+    "Какие перемены во мне уже заметны близким?",
+    "Какие три слова подходят моему сегодняшнему состоянию?",
+    "Что для меня означает быть собой рядом с другими?",
+    "Чем я отличаюсь от себя год назад?",
+    "Чему я сейчас учусь у самой себя?",
+    "Какое своё желание я узнаю в этом образе?"
+  ],
+  "Чувства и эмоции": [
+    "Какое чувство сейчас просит моего внимания?",
+    "Какой цвет подошёл бы моему настроению?",
+    "Что меня порадовало в последние дни?",
+    "Как я замечаю первые признаки раздражения?",
+    "О чём мне хочется погрустить?",
+    "Где в моём дне есть место восторгу?",
+    "Какие два чувства я испытываю одновременно?",
+    "Как меняется моя речь, когда я волнуюсь?",
+    "В какой ситуации я прячу улыбку?",
+    "Как я показываю близким, что мне больно?",
+    "Чего мне хочется в минуту обиды?",
+    "Что я делаю с неожиданной радостью?",
+    "Какую эмоцию мне трудно назвать?",
+    "Что помогает мне выдержать паузу в споре?",
+    "Как звучало бы письмо от моего настроения?"
+  ],
+  "Самооценка": [
+    "За что я могу себя уважать уже сегодня?",
+    "Какое достижение я привыкла считать мелочью?",
+    "С кем я себя сравниваю и в какие моменты?",
+    "Что я отвечаю, когда меня хвалят?",
+    "Как бы я описала свои сильные стороны другу?",
+    "Как я обращаюсь с собой после ошибки?",
+    "Чем я горжусь, даже если этого никто не заметил?",
+    "Какой комплимент мне хочется принять всерьёз?",
+    "По каким признакам я решаю, что сделала достаточно?",
+    "Какой навык стал для меня настолько привычным, что я его не ценю?",
+    "За что мне хочется себя поблагодарить?",
+    "Что я разрешила бы себе с чуть большей уверенностью?",
+    "Какие слова о себе я хочу пересмотреть?",
+    "Когда я в последний раз заступилась за себя?",
+    "Что я ценю в себе в день, когда ничего не успела?"
+  ],
+  "Отношения с телом": [
+    "Что я сейчас чувствую в теле?",
+    "В какой позе мне легче дышать?",
+    "Какое движение хочется сделать, глядя на карту?",
+    "Где я ощущаю тепло прямо сейчас?",
+    "Как я понимаю, что пора сделать перерыв?",
+    "Что моим рукам хочется взять или отпустить?",
+    "Как изменилась моя походка за сегодняшний день?",
+    "Какая одежда даёт мне чувство свободы?",
+    "Как я замечаю удовольствие от движения?",
+    "Какую заботу о теле я откладываю?",
+    "Что в моём окружении помогает мне расслабиться?",
+    "Каким бывает моё дыхание в ожидании важного события?",
+    "Как я чувствую, что рядом с человеком мне спокойно?",
+    "За что я благодарна своему телу сегодня?",
+    "Что изменится в этом моменте, если я устроюсь поудобнее?"
+  ],
+  "Внутренние ресурсы": [
+    "Что даёт мне опору прямо сейчас?",
+    "На какой свой навык я могу положиться?",
+    "Какое воспоминание возвращает мне ощущение силы?",
+    "К кому я могу обратиться с конкретной просьбой?",
+    "Что мне однажды помогло в похожей ситуации?",
+    "Где мне легче всего собраться с мыслями?",
+    "Какое маленькое удовольствие наполняет меня энергией?",
+    "Какой предмет рядом напоминает мне о важном?",
+    "Что получается у меня даже в непростой день?",
+    "Как я понимаю, что силы возвращаются?",
+    "Какими словами я могу себя поддержать?",
+    "Что я уже умею делать самостоятельно?",
+    "Какой свой талант я хочу использовать чаще?",
+    "Где в моей жизни есть место для тишины?",
+    "Что я могу принять от других с благодарностью?"
+  ],
+  "Усталость и восстановление": [
+    "Какого отдыха мне не хватает?",
+    "Что незаметно отнимает у меня силы?",
+    "Какой пункт в расписании можно сегодня упростить?",
+    "Когда я отдыхаю и при этом продолжаю мысленно работать?",
+    "Что мне хочется делать медленнее?",
+    "С чего начался бы мой свободный час?",
+    "Что я готова отложить до завтра?",
+    "Какой звук помогает мне переключиться?",
+    "Как выглядит вечер, после которого мне хорошо утром?",
+    "Что я пытаюсь успеть из чувства долга?",
+    "Какую часть забот можно с кем-то разделить?",
+    "Как я выбираю между уединением и компанией?",
+    "Что даст мне десять минут без экрана?",
+    "Какой ритм недели подходит мне сейчас?",
+    "Чем я хочу завершить сегодняшний день?"
+  ],
+  "Личные границы": [
+    "Где мне хочется яснее обозначить свою границу?",
+    "На что я соглашаюсь по привычке?",
+    "Как я чувствую, что мне нужно больше пространства?",
+    "Какую просьбу мне трудно отклонить?",
+    "Сколько времени мне нужно на обдумывание ответа?",
+    "В каких разговорах я теряю из виду своё мнение?",
+    "Какие слова помогут мне взять паузу?",
+    "Как я хочу распорядиться своим личным временем?",
+    "О чём я предпочитаю рассказывать только близким?",
+    "Что помогает мне спокойно принять чужой отказ?",
+    "В какой ситуации я беру на себя слишком много?",
+    "Как выглядит удобная для меня дистанция в общении?",
+    "Что стоит обсудить до следующей встречи?",
+    "Что я хочу оставить за пределами своего дома?",
+    "Как звучит моё уверенное и доброжелательное «нет»?"
+  ],
+  "Любовь и партнёрство": [
+    "Как я узнаю, что меня любят?",
+    "О чём мне хочется поговорить с любимым человеком?",
+    "Какой знак внимания особенно важен для меня?",
+    "Что мы умеем делать вместе с удовольствием?",
+    "Как я сохраняю свои интересы в близких отношениях?",
+    "Какого общего опыта мне хочется?",
+    "Когда мне легко просить о нежности?",
+    "В чём я жду понимания без слов?",
+    "Что я хочу лучше узнать о партнёре?",
+    "Как я показываю свою любовь в обычный день?",
+    "Что помогает нам слышать друг друга в споре?",
+    "Какой момент близости я часто вспоминаю?",
+    "Какое обещание в отношениях я могу дать от себя?",
+    "Чего я жду от следующего свидания?",
+    "Как я представляю себе взаимность?"
+  ],
+  "Семья и родительство": [
+    "Какую семейную традицию я хочу продолжить?",
+    "Что для меня значит чувствовать себя дома?",
+    "Какую новую традицию я могу придумать?",
+    "Какие семейные слова до сих пор звучат во мне?",
+    "Что я поняла о родителях с возрастом?",
+    "Какую роль я обычно занимаю в семье?",
+    "Чему я могу поучиться у детей?",
+    "Каким я хочу сделать обычный семейный вечер?",
+    "Как я прошу родных о помощи?",
+    "О чём я хочу рассказать младшим в семье?",
+    "Что ребёнок может узнать, наблюдая за тем, как я отдыхаю?",
+    "Какие домашние обязанности хочется распределить иначе?",
+    "Чего мне не хватает в общении с родными?",
+    "Какой момент семейной истории мне хочется сохранить?",
+    "Как выразить тепло близким на этой неделе?"
+  ],
+  "Внутренний ребёнок": [
+    "Что в детстве увлекало меня на целый день?",
+    "Какие слова мне хотелось услышать в детстве?",
+    "Куда бы я пригласила маленькую себя на прогулку?",
+    "Какой запах напоминает мне о детстве?",
+    "Какой детской мечте я до сих пор улыбаюсь?",
+    "Что я хочу снова попробовать ради игры?",
+    "О каком моём сегодняшнем поступке мне хотелось бы рассказать себе в детстве?",
+    "Кому мне было легко доверить свой секрет?",
+    "Какой уголок дома я бы устроила для игры?",
+    "Чего я ждала от взрослых, когда ошибалась?",
+    "Как я сейчас могу подарить себе это внимание?",
+    "В какой момент я забываю о времени, как в детстве?",
+    "Какая игрушка могла бы стать героиней этой истории?",
+    "Что мне хочется нарисовать, если никто не будет оценивать?",
+    "О чём маленькая я спросила бы меня сегодня?"
+  ],
+  "Чужое мнение и критика": [
+    "Чей голос я вспоминаю, когда сомневаюсь в себе?",
+    "Как я отличаю полезную обратную связь от оценки?",
+    "Чьего одобрения я сейчас жду?",
+    "Какие замечания я принимаю близко к сердцу?",
+    "Что помогает мне вернуться к своему мнению?",
+    "Что я выбираю, когда никто не даёт советов?",
+    "О чём я хочу попросить человека, который меня критикует?",
+    "Какая часть услышанного может оказаться полезной?",
+    "Как я реагирую на чужое несогласие?",
+    "Какие слова поддержки мне легче всего услышать?",
+    "Чьему вкусу я доверяю в этом вопросе и почему?",
+    "Когда чужая уверенность меняет мои планы?",
+    "В чём мне хочется перестать оправдываться?",
+    "Какая моя идея нуждается в тишине, прежде чем я ею поделюсь?",
+    "Какой ответ на критику я хотела бы попробовать в следующий раз?"
+  ],
+  "Страхи и убеждения": [
+    "Чего я опасаюсь в этой ситуации?",
+    "Что известно мне наверняка о том, что меня тревожит?",
+    "Какая мысль появляется перед трудным разговором?",
+    "Что я стараюсь уберечь, когда осторожничаю?",
+    "Какой свой вывод о мире я хочу проверить?",
+    "В чём я допускаю возможность ошибиться?",
+    "Что сделало бы первый шаг спокойнее?",
+    "Когда у меня уже получалось действовать, несмотря на страх?",
+    "Какую неопределённость я готова выдержать сегодня?",
+    "Что я называю невозможным слишком рано?",
+    "Какое правило из прошлого всё ещё управляет моим решением?",
+    "Какая поддержка мне нужна перед переменой?",
+    "Что изменится, если я дам себе право на пробу?",
+    "Как выглядит достаточно безопасный для меня эксперимент?",
+    "Что я могу выбрать, даже когда сомневаюсь?"
+  ],
+  "Откладывание и самосаботаж": [
+    "На каком месте я обычно останавливаюсь?",
+    "Какое дело я снова перенесла на потом?",
+    "Что я чувствую за минуту до того, как отвлекаюсь?",
+    "Какой части этой задачи мне хочется избежать?",
+    "Что я получаю благодаря отсрочке?",
+    "Чего мне не хватает, чтобы начать?",
+    "Какую планку я поставила себе на этот раз?",
+    "Что я всё ещё пытаюсь довести до совершенства?",
+    "Как может выглядеть черновик моего решения?",
+    "На что я переключаюсь вместо важного дела?",
+    "Какая часть задачи кажется слишком большой?",
+    "Как я пойму, что работу пора закончить?",
+    "О чём говорит моё нежелание продолжать?",
+    "Какой шаг займёт меньше пяти минут?",
+    "Что поможет мне вернуться к делу после перерыва?"
+  ],
+  "Принятие решений": [
+    "Какой выбор на самом деле стоит передо мной?",
+    "Чего я хочу для себя в каждом из вариантов?",
+    "Какой информации мне пока не хватает?",
+    "Что важно сохранить при любом решении?",
+    "Какой вариант вызывает у меня любопытство?",
+    "С чем мне придётся попрощаться при этом выборе?",
+    "На что я готова потратить время?",
+    "Какие последствия я смогу изменить позже?",
+    "Какой ещё путь я упустила из виду?",
+    "Что я посоветовала бы близкому человеку в такой ситуации?",
+    "Какой критерий для меня важнее остальных?",
+    "Что происходит, если я пока ничего не решаю?",
+    "Какую часть решения я могу опробовать заранее?",
+    "Кому я хочу объяснить свой выбор и зачем?",
+    "Как я пойму, что пришло время действовать?"
+  ],
+  "Карьера и самореализация": [
+    "Когда я ощущаю смысл своей работы?",
+    "О каком своём проекте мне хочется рассказать другим?",
+    "Какие задачи я выбираю с интересом?",
+    "За какой помощью ко мне чаще обращаются коллеги?",
+    "Чему я хочу научиться в ближайший месяц?",
+    "Какая рабочая среда помогает мне думать?",
+    "Как я отношусь к возможности стать заметнее?",
+    "В какой роли мне любопытно попробовать себя?",
+    "Что я хочу изменить в начале рабочего дня?",
+    "Какую идею я давно хочу представить вслух?",
+    "Как мне хочется рассказывать о своём деле в блоге?",
+    "За какой результат мне приятно отвечать?",
+    "Что я понимаю под профессиональным ростом сейчас?",
+    "Кто вдохновляет меня своим отношением к делу?",
+    "Какой шаг приблизит меня к работе в своём ритме?"
+  ],
+  "Финансовое состояние": [
+    "Что я чувствую, когда смотрю на свои расходы?",
+    "Какая покупка за последнее время меня порадовала?",
+    "Что для меня значит финансовое спокойствие?",
+    "Как я принимаю решения о крупных тратах?",
+    "Какие расходы лучше всего отражают мои ценности?",
+    "О какой стороне своих финансов я хочу узнать больше?",
+    "Что мне удобно планировать заранее?",
+    "Как я замечаю, что трачу деньги под влиянием настроения?",
+    "Какой разговор о деньгах я откладываю?",
+    "Что я чувствую, когда называю цену своей работы?",
+    "Какое приобретение я обдумываю сейчас?",
+    "Как я хочу отмечать свои финансовые успехи?",
+    "Что в моём отношении к деньгам изменилось за год?",
+    "Как я различаю свои и чужие финансовые ожидания?",
+    "Какой вопрос о повседневных расходах я хочу прояснить?"
+  ],
+  "Денежные установки": [
+    "Какую фразу о деньгах я чаще всего слышала в детстве?",
+    "Чему меня научил первый собственный заработок?",
+    "Какие чувства вызывает у меня просьба об оплате?",
+    "Как я решаю, что могу позволить себе удовольствие?",
+    "Что я думаю о людях, которые зарабатывают больше меня?",
+    "Какое семейное правило о деньгах мне подходит и сейчас?",
+    "Что мне хочется пересмотреть в привычке экономить?",
+    "Что для меня значит щедрость по отношению к себе?",
+    "С какими мыслями я принимаю дорогой подарок?",
+    "Как я связываю заработок и количество усилий?",
+    "В каких ситуациях мне трудно говорить о вознаграждении?",
+    "Какую денежную привычку я переняла у близких?",
+    "Что я подразумеваю, когда говорю «слишком дорого»?",
+    "Какая мысль о деньгах помогает мне сохранять спокойствие?",
+    "Что я хочу передать следующему поколению о деньгах?"
+  ],
+  "Изобилие и ценность": [
+    "Чего в моей жизни сейчас вдоволь?",
+    "Что делает мой день богаче?",
+    "Какая простая вещь кажется мне роскошью?",
+    "Кому я хочу сказать спасибо за недавний подарок?",
+    "Как я делюсь тем, что умею?",
+    "Что мне труднее всего принимать от других?",
+    "Как я понимаю, что обмен был справедливым?",
+    "Какие плоды своего труда я хочу заметить?",
+    "Что я берегу для особого случая?",
+    "Как бы я провела день с ощущением, что у меня достаточно времени?",
+    "В чём проявляется моя щедрость без усилий?",
+    "Что я ценю в своём доме больше всего?",
+    "Какую из доступных мне возможностей я пока не использую?",
+    "Что хочется праздновать уже сейчас?",
+    "Что я хочу сохранить, даже если мои обстоятельства изменятся?"
+  ],
+  "Творчество": [
+    "Какой сюжет мне хочется придумать сегодня?",
+    "Какую деталь этой карты я перенесла бы в свой рисунок?",
+    "Какой материал мне приятно держать в руках?",
+    "Что вдохновило меня в последний раз?",
+    "Как я начинаю работу перед чистым листом?",
+    "Какая музыка подошла бы к этой сцене?",
+    "Кому я хочу показать незавершённую работу?",
+    "Что я создала бы без зрителей и оценок?",
+    "Какой цвет я редко использую и почему?",
+    "Что происходит с моей идеей, когда я рассказываю о ней?",
+    "Какая случайность помогла мне что-то придумать?",
+    "В каком повседневном деле мне хочется больше фантазии?",
+    "Как выглядело бы моё место для творчества?",
+    "Что я бы изменила в финале любимой истории?",
+    "Как дать новой задумке первые пятнадцать минут?"
+  ],
+  "Мечты и цели": [
+    "О чём я мечтаю в последнее время?",
+    "Какую мечту мне хочется произнести вслух?",
+    "Что я надеюсь почувствовать, когда достигну цели?",
+    "По каким признакам я узнаю свою мечту среди чужих ожиданий?",
+    "Какая часть пути уже приносит удовольствие?",
+    "Чему я готова посвятить ближайшие выходные?",
+    "Что я хочу увидеть за пределами привычного маршрута?",
+    "Как выглядит один обычный день после исполнения мечты?",
+    "Что я готова освободить в расписании для своей цели?",
+    "С кем мне интересно пройти часть этого пути?",
+    "Что я сделала за последнюю неделю в нужном направлении?",
+    "Какая цель уже потеряла для меня смысл?",
+    "Чего я хочу попробовать до конца сезона?",
+    "Как я буду отмечать промежуточный результат?",
+    "Что из желаемого можно привнести в жизнь прямо сегодня?"
+  ],
+  "Перемены и утраты": [
+    "С чем мне сейчас приходится прощаться?",
+    "Что я хочу унести с собой из прошлого периода?",
+    "Какая привычная вещь помогает мне среди перемен?",
+    "Что я уже успела освоить в новых обстоятельствах?",
+    "По чему я скучаю больше всего?",
+    "Как я хочу сохранить дорогое воспоминание?",
+    "Какая часть перемен вызывает во мне надежду?",
+    "Где мне хочется замедлиться?",
+    "О какой помощи мне сейчас легче всего попросить?",
+    "Что остаётся в моей жизни узнаваемым?",
+    "Какую историю о прошлом мне хочется рассказать?",
+    "Что я пока не готова менять?",
+    "Как я могу обозначить для себя завершение этого этапа?",
+    "Какая новая возможность едва заметна на горизонте?",
+    "Что может сделать мой завтрашний день чуть мягче?"
+  ],
+  "Духовное развитие": [
+    "В какие минуты я чувствую связь с чем-то большим?",
+    "Как я узнаю свой внутренний голос?",
+    "Какая личная традиция возвращает меня к себе?",
+    "За что мне хочется поблагодарить этот день?",
+    "Что я слышу, когда на несколько минут остаюсь в тишине?",
+    "В каком месте мне легче почувствовать благоговение?",
+    "Что для меня священно в повседневной жизни?",
+    "Что я замечаю во время прогулки без цели?",
+    "Какое намерение мне хочется взять в новый день?",
+    "Как я отличаю тихую интуицию от спешки?",
+    "Какое время года похоже на мой внутренний мир?",
+    "Когда я чувствую согласие между словами и поступками?",
+    "Какой образ мне хочется взять с собой в медитацию?",
+    "Что я хочу лучше понять о своей вере?",
+    "Как проявляется моя забота о мире в маленьких поступках?"
+  ],
+  "Архетипы и символы": [
+    "Какой символ на карте кажется мне знакомым?",
+    "Какую сказку напоминает мне этот образ?",
+    "Кто мог бы стать проводником в этой истории?",
+    "Какая черта героя мне близка?",
+    "Какой предмет на картине я взяла бы в дорогу?",
+    "Что в этой сцене похоже на порог?",
+    "Какое животное я представлю рядом с собой?",
+    "Если бы образ стал талисманом, о чём он напоминал бы?",
+    "Что прячется за границей видимой части картины?",
+    "Какую роль я выбрала бы в этом мифе?",
+    "Какая стихия чувствуется в изображении?",
+    "Как я назвала бы место на этой карте?",
+    "Какая деталь могла бы стать ключом к истории?",
+    "Какой символ я часто замечаю в своей жизни?",
+    "Как изменится образ, если мысленно перенести его в другой сезон?"
+  ],
+  "Подсказки и действия": [
+    "Какой небольшой шаг мне по силам сегодня?",
+    "С какого разговора я хочу начать?",
+    "Какое действие я могу упростить вдвое?",
+    "Что нужно подготовить заранее?",
+    "Что я хочу сделать сразу после этой практики?",
+    "Кого я могу попросить напомнить мне о моём намерении?",
+    "На какое время я назначу первый шаг?",
+    "Что поможет мне продолжить, если что-то пойдёт иначе?",
+    "По какому признаку я замечу первый результат?",
+    "Какой вопрос я задам человеку с похожим опытом?",
+    "Что я хочу попробовать хотя бы один раз?",
+    "Как убрать одно препятствие со своего пути?",
+    "От чего я могу сегодня отказаться, чтобы освободить место для важного?",
+    "Когда мне стоит остановиться и посмотреть, что получилось?",
+    "Какое обещание себе я готова выполнить в течение суток?"
+  ]
+};
+
+;
+// Независимая от интерфейса логика колоды, дневника и текста для чата.
+const Mak = (() => {
+  function randomIndex(n) {
+    if (!Number.isSafeInteger(n) || n<1 || n>0xffffffff) throw new RangeError('Пустой список');
+    if(typeof crypto==='undefined' || !crypto.getRandomValues)return Math.floor(Math.random()*n);
+    const rand = new Uint32Array(1);
+    const limit = 4294967296 - 4294967296 % n;
+    do { crypto.getRandomValues(rand); } while (rand[0] >= limit);
+    return rand[0] % n;
+  }
+  function shuffle(items) {
+    const arr = items.slice();
+    for(let i=arr.length-1;i>0;i--) {
+      const k=randomIndex(i+1);
+      [arr[i],arr[k]]=[arr[k],arr[i]];
+    }
+    return arr;
+  }
+  class Deck {
+    constructor(ids,state) {
+      this.ids=ids.slice();
+      this.signature=ids.join(',');
+      if(new Set(ids).size!==ids.length || ids.length<3) throw Error('Проверьте состав колоды');
+      const valid=a=>Array.isArray(a) && new Set(a).size===a.length && a.every(id=>ids.includes(id));
+      const reuse=state?.signature===this.signature && valid(state.rest) && valid(state.last) && state.last.length<=3;
+      this.rest=reuse?state.rest.slice():shuffle(ids);
+      this.last=reuse?state.last.slice():[];
+    }
+    snapshot() {
+      return {signature:this.signature,rest:this.rest.slice(),last:this.last.slice()};
+    }
+    mix() {
+      this.rest=shuffle(this.rest);
+    }
+    take(n) {
+      if(![1,3].includes(n)) throw Error('Одна или три карты');
+      const drawn=[];
+      for (let k=0;k<n;k++) {
+        if(!this.rest.length) this.rest=shuffle(this.ids);
+        // На границе кругов не повторяем одну карту дважды в тройке.
+        let pos=this.rest.findIndex(id=>!drawn.includes(id) && !this.last.includes(id));
+        if(pos<0) pos=this.rest.findIndex(id=>!drawn.includes(id));
+        if(pos<0) throw Error('Не хватает карт');
+        drawn.push(this.rest.splice(pos,1)[0]);
+      }
+      this.last=drawn.slice();
+      return drawn;
+    }
+  }
+  function plural(n) {
+    const f=n%100, d=f%10;
+    return n+' '+(f>=11&&f<=14?'карт':d===1?'карта':d>=2&&d<=4?'карты':'карт');
+  }
+  function message(entry, descriptions, cfg, shareNotes=false) {
+    const sections=[
+      cfg.chatStart,
+      entry.question ? 'Мой вопрос — «'+entry.question+'».' : 'Я выбираю свободную практику без заранее заданного вопроса.',
+      entry.ids.map((id,i)=> (entry.ids.length>1 ? (i+1)+'. '+cfg.three[i][0]+' — ' : 'На моей карте — ')+descriptions.get(id)+'.').join('\n')
+    ];
+    if(shareNotes && entry.note.trim()) sections.push('Мои заметки\n'+entry.note);
+    return sections.join('\n\n');
+  }
+  function validateEntries(rows,descriptions) {
+    if(!Array.isArray(rows) || rows.length>20000) throw Error('Неверный список');
+    const seen=new Set();
+    return rows.map(row=>{
+      const {id,date,ids,question,note}=row||{};
+      if(typeof id!=='string'|| !/^[a-z0-9-]{6,80}$/i.test(id) || seen.has(id)
+        || typeof date!=='string'|| date.length>40 || isNaN(Date.parse(date))
+        || !Array.isArray(ids)|| ![1,3].includes(ids.length)|| new Set(ids).size!==ids.length || !ids.every(key=>descriptions.has(key))
+        || typeof question!=='string'|| question.length>400 || typeof note!=='string'||note.length>6000)
+        throw Error('Неверная запись');
+      seen.add(id);
+      return {id,date,ids:ids.slice(),question,note};
+    });
+  }
+  function merge(current,incoming){
+    const known=new Set(current.map(e=>e.id));
+    const next=current.concat(incoming.filter(e=>!known.has(e.id)));
+    return next.sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+  }
+  return {randomIndex,shuffle,plural,Deck,message,validateEntries,merge};
+})();
+if(typeof module!=='undefined' && module.exports)module.exports=Mak;
+
+;
+// Значки, орнамент и звёздное небо. Иллюстрации самой колоды перечислены в cards.js.
+const ICONS = {
+ cards:'<rect x="9.5" y="3" width="11" height="16" rx="2" transform="rotate(10 15 11)"/><path d="m7 6-3 .7a2 2 0 0 0-1.5 2.4l2.4 10.2a2 2 0 0 0 2.4 1.5l5-1.1"/><path d="m15 8 .7 2.2 1.8.8-1.8.7L15 14l-.8-2.3-1.7-.7 1.7-.8Z" fill="currentColor" stroke="none"/>',
+ journal:'<path d="M6 3h13v18H6a2.5 2.5 0 0 1-2.5-2.5v-13A2.5 2.5 0 0 1 6 3Zm-2.5 15.5A2.5 2.5 0 0 1 6 16h13M9 3v9.5l2.5-2 2.5 2V3"/>',
+ book:'<path d="M12 6Q7 3 2 4.5V19q5-1.5 10 1.5Q17 17.5 22 19V4.5Q17 3 12 6Zm0 0v14"/>',
+ muted:'<path d="M3 9h4l5-4v14l-5-4H3zM16.5 10l5 5m0-5-5 5"/>',
+ sound:'<path d="M2 9h4l5-4v14l-5-4H2zM15 8q4 4 0 8m3.4-11q7 7 0 14"/>',
+ expand:'<path d="M3.5 9V3.5H9M15 3.5h5.5V9m0 6v5.5H15m-6 0H3.5V15"/>',
+ compress:'<path d="M9 3v6H3m12-6v6h6m0 6h-6v6M3 15h6v6"/>',
+ feather:'<path d="M21 3C10 2 3 9 5 18c6 1 8-1 10-4l-3-1 5-.5C19 10 21 7 21 3ZM2 22 15 9"/>',
+ bulb:'<path d="M8.5 16.5C8.5 13 5 13 5 8.5a7 7 0 0 1 14 0c0 4.5-3.5 4.5-3.5 8zm.5 3h6M11 22h2M10 9l2 2 2-2m-2 2v5.5"/>',
+ magic:'<path d="M10 3Q11 12 18 13Q11 14 10 23Q9 14 2 13Q9 12 10 3Z" fill="currentColor" stroke="none"/><path d="M18 1Q18.6 5 22 6Q18.6 6.5 18 11Q17.4 6.5 14 6Q17.4 5 18 1ZM20 15Q20.5 18 23 18.5Q20.5 19 20 22Q19.5 19 17 18.5Q19.5 18 20 15Z" fill="currentColor" stroke="none"/>',
+ trio:'<rect x="7.5" y="3.5" width="9" height="15" rx="1.6"/><path d="M5 6 2.5 7a1.6 1.6 0 0 0-1 2l3.2 10.3a1.5 1.5 0 0 0 2 1l1.3-.4m11-14 2.5 1a1.6 1.6 0 0 1 1 2l-3.2 10.3a1.5 1.5 0 0 1-2 1l-1.3-.4"/>',
+ shuffle:'<path d="M3 6h2.6c5.4 0 7.2 12 12.7 12H21m-3-3 3 3-3 3M3 18h2.6c2 0 3.1-1.6 4.3-3.1M14 9.2c1.3-2.1 2.5-3.2 4.4-3.2H21m-3-3 3 3-3 3"/>',
+ back:'<path d="m10 5-7 7 7 7M3 12h18"/>', forward:'<path d="m14 5 7 7-7 7M3 12h18"/>',
+ down:'<path d="m5 9 7 7 7-7"/>', close:'<path d="M5 5l14 14M5 19 19 5"/>',
+ zoom:'<circle cx="10" cy="10" r="7"/><path d="m16 16 5 5M7 10h6m-3-3v6"/>',
+ chat:'<path d="M21 11a9 9 0 0 1-9 9 10 10 0 0 1-4.4-1L3 21l1-5a9 9 0 1 1 17-5z"/><path d="M12 6q.4 4.6 4.5 5Q12.4 11.4 12 16q-.4-4.6-4.5-5 4.1-.4 4.5-5" fill="currentColor" stroke="none"/>',
+ refresh:'<path d="M21 4v6h-6M3 20v-6h6m-6-5a9 9 0 0 1 17-1l1 2m0 5a9 9 0 0 1-17 1l-1-2"/>',
+ download:'<path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/>',
+ upload:'<path d="M12 15V2m-5 5 5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/>',
+ search:'<circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/>',
+ external:'<path d="M13 4H4v16h16v-9M16 2h6v6m0-6L11 13"/>',
+ trash:'<path d="M3 6h18M9 6V3h6v3M5 6l1.5 15h11L19 6M10 10l.5 7m3.5-7-.5 7"/>',
+ copy:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H3V3h13v2"/>',
+ ok:'<path d="m4 13 5 5L20 6"/>'
+};
+function icon(name) {
+  return '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[name]+'</svg>';
+}
+document.querySelectorAll('[data-i]').forEach(el=>el.outerHTML=icon(el.dataset.i));
+(function decor() {
+  let seed=84;
+  const rand=()=> (seed=seed*16807%2147483647)/2147483647;
+  let sky='',orbit='';
+  for (let n=0;n<166;n++) {
+    const d=rand()*1.65+0.6;
+    sky+='<b style="left:'+rand()*100+'%;top:'+rand()*80+'%;width:'+d+'px;opacity:'+(rand()*.5+.15)+';animation-delay:-'+rand()*9+'s"></b>';
+  }
+  document.getElementById('stars').innerHTML=sky;
+  for (const [r,op,dash] of [[303,.6,''],[290,.7,'1 7'],[238,.4,''],[231,.5,'1 6']]) {
+    orbit+='<circle r="'+r+'" stroke="currentColor" stroke-width=".9" opacity="'+op+'" stroke-dasharray="'+dash+'"/>';
+  }
+  for (let n=0;n<144;n++){
+    const angle=2.5*n, tall=n%12===0?17:n%3===0?9:4;
+    orbit+='<path d="M 0 -303 v'+tall+'" transform="rotate('+angle+')" stroke="currentColor" opacity=".52" stroke-width="1"/>';
+  }
+  const spark=(x,y,size)=>'<use href="#spark" transform="translate('+x+' '+y+') scale('+size+')"/>';
+  for (let n=0;n<84;n++){
+    const a=rand()*Math.PI*2,r=180+rand()*163;
+    orbit+='<circle cx="'+(r*Math.cos(a))+'" cy="'+(r*Math.sin(a))+'" r="'+(.5+rand()*1.5)+'" fill="currentColor" opacity="'+(.25+rand()*.65)+'"/>';
+  }
+  // Тонкие дуги и подвески по краям звёздного круга.
+  for(const sign of [1,-1]){
+    orbit+='<g transform="scale('+sign+' 1)"><g stroke="currentColor" stroke-width=".95"><path opacity=".72" d="M20 -270A270 270 0 0 1 257 83M53 -182A190 190 0 0 1 175 -73M152 213A268 268 0 0 1 47 264"/><path d="M296 -70v132M262 -149v61" opacity=".65"/><circle cx="262" cy="-150" r="5"/><circle cx="296" cy="-70" r="3" fill="currentColor"/><path d="M0 -303h46M45 -307l4 4-4 4-4-4z"/></g>'+spark(296,64,1.15)+spark(262,-86,.63)+spark(146,-265,.86)+spark(205,208,.65)+spark(78,-226,.5)+'</g>';
+  }
+  orbit+='<circle cy="-303" r="32" fill="#111937" stroke="currentColor" stroke-width=".8"/><circle cy="-303" r="26.5" stroke="currentColor" stroke-dasharray="1 4" opacity=".85"/><path d="M 4 -322 A19 19 0 1 0 18 -295 A17.4 17.4 0 0 1 4 -322Z" fill="currentColor"/>'+spark(8,-309,.46)+spark(-225,-214,.7)+spark(317,-115,.82)+spark(-330,8,.76)+spark(0,303,1.1);
+  document.querySelector('.orbit').innerHTML=orbit;
+})();
+
+;
+'use strict';
+const $ = id=>document.getElementById(id);
+const one = sel=>document.querySelector(sel);
+const click = (id,handler)=>$(id).addEventListener('click',handler);
+const make = (type,txt,className)=>{
+  const result=document.createElement(type);
+  if(txt!=null) result.textContent=txt;
+  if(className) result.className=className;
+  return result;
+};
+const names=new Map(CARDS);
+const telegramView=document.body.hasAttribute('data-telegram');
+const tabPictures=new Map();
+const src=id=>window.INLINE_ART?.[id] || tabPictures.get(id) || id+'.webp';
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,motion.matches?0:ms));
+function picture(id) {
+  const img=new Image();
+  img.alt=names.get(id);
+  img.src=src(id);
+  img.draggable=false;
+  return img;
+}
+async function loaded(img){
+  if(!img.complete)await new Promise((resolve,reject)=>{
+    img.onload=resolve;
+    img.onerror=()=>reject(Error('Карта не загружена'));
+  });
+  if(!img.naturalWidth)throw Error('Не удалось прочитать карту');
+  if(img.decode)try{await img.decode()}catch(err){if(!img.naturalWidth)throw err}
+  return img;
+}
+function assetDownload(href,filename){
+  const a=make('a');
+  a.download=filename;
+  a.href=href;
+  a.hidden=true;
+  (document.querySelector('dialog[open]')||document.body).append(a);
+  a.click(); a.remove();
+}
+function saveBlob(contents,type,filename) {
+  const url=URL.createObjectURL(new Blob(contents,{type}));
+  assetDownload(url,filename);
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+function show(id) {
+  const d=$(id);
+  if(typeof d.showModal!=='function'){
+    d.showModal=()=>d.setAttribute('open','');
+    d.close=()=>d.removeAttribute('open');
+    d.classList.add('legacy');
+  }
+  if(!d.open) d.showModal();
+  const box=d.querySelector('.scroll');
+  if(box) box.scrollTop=0;
+}
+function dismiss(d) {
+  if(d.id==='entry' && $('entryNote').value!==editing.note){
+    askConfirm('Закрыть без сохранения?', 'Изменения в этой записи будут потеряны.', 'Закрыть',()=>d.close());
+  } else d.close();
+}
+document.querySelectorAll('dialog').forEach(d=>{
+  d.querySelectorAll('.close').forEach(b=>b.addEventListener('click',()=>dismiss(d)));
+  d.addEventListener('cancel',e=>{e.preventDefault();dismiss(d)});
+  let onEdge=false;
+  d.addEventListener('pointerdown',e=>{onEdge=e.target===d});
+  d.addEventListener('click',e=>{if(onEdge && e.target===d) dismiss(d); onEdge=false});
+});
+function askConfirm(title,body,button,done){
+  $('checkTitle').textContent=title;
+  $('checkBody').textContent=body;
+  $('approve').textContent=button;
+  $('approve').onclick=()=>{$('confirm').close();done()};
+  show('confirm');
+}
+let toastTimer;
+function toast(text,ms=2400) {
+  clearTimeout(toastTimer);
+  const t=$('toast');
+  const top=Array.from(document.querySelectorAll('dialog[open]')).pop();
+  (top||document.body).append(t);
+  t.textContent=text;t.hidden=false;
+  toastTimer=setTimeout(()=>{t.hidden=true;document.body.append(t)},ms);
+}
+const brand=one('.brand');
+brand.querySelector('span').textContent=SETTINGS.brand;
+brand.setAttribute('aria-label',SETTINGS.brand+', к началу');
+document.title=SETTINGS.title.join(' ')+' · Метафорические карты';
+$('title').firstChild.textContent=SETTINGS.title[0];
+one('#title em').firstChild.textContent=SETTINGS.title[1];
+one('.lead').textContent=SETTINGS.lead;
+
+const storeKey='aphrodite.mak.v1.';
+function readKey(key,fb){
+  try{return JSON.parse(localStorage.getItem(storeKey+key))??fb}catch{return fb}
+}
+function writeKey(key,v){
+  try{localStorage.setItem(storeKey+key,JSON.stringify(v));return true}catch{return false}
+}
+const deck=new Mak.Deck(Array.from(names.keys()),readKey('deck',null));
+$('deckCount').textContent=Mak.plural(deck.ids.length);
+let current=null, activeCard=0, originalNote='', busy=false, mixing=false, reflectIndex=-1;
+const hasChanges=()=> current && $('note').value!==originalNote;
+function protectNote(done){
+  if(hasChanges())askConfirm('Продолжить без сохранения?', 'Заметка ещё не сохранена. Чтобы вернуться к ней, нажмите «Отмена» и сохраните запись в дневник.', 'Продолжить',done);
+  else done();
+}
+window.addEventListener('beforeunload',e=>{
+  if(hasChanges() || ($('entry').open && editing && $('entryNote').value!==editing.note)){
+    e.preventDefault();e.returnValue=true;
+  }
+});
+function home(){
+  if(busy || !current)return;
+  protectNote(()=>{
+    current=null;
+    $('note').value='';
+    $('reading').hidden=true;
+    $('start').hidden=false;
+    resizeQuestion();
+    $('draw').focus({preventScroll:true});
+    window.scrollTo(0,0);
+  });
+}
+click('navMain',home);click('goHome',home);
+brand.addEventListener('click',e=>{e.preventDefault();home()});
+click('mix',async()=>{
+  if(busy||mixing)return;
+  mixing=true;
+  deck.mix();
+  writeKey('deck',deck.snapshot());
+  $('fan').classList.add('mixing');
+  await wait(940);
+  $('fan').classList.remove('mixing');
+  if(!busy && !current)toast('Колода перемешана',1500);
+  mixing=false;
+});
+function showArt(index) {
+  activeCard=index;
+  const count=current.ids.length, multi=count>1, key=current.ids[index];
+  $('art').alt=names.get(key);
+  $('art').src=src(key);
+  const caption=multi?'Карта '+(index+1)+' из 3 · '+SETTINGS.three[index][0]:'Одна карта';
+  one('#readingLabel span:last-child').textContent=caption;
+  $('reflection').textContent=multi?SETTINGS.three[index][1]:SETTINGS.prompts[0];
+  reflectIndex=multi?-1:0;
+  Array.from($('thumbnails').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===index?'true':'false'));
+}
+function thumbList(node,ids,select){
+  node.replaceChildren();
+  ids.forEach((id,i)=>{
+    const btn=make('button');
+    btn.setAttribute('aria-label','Карта '+(i+1)+(ids.length>1?' · '+SETTINGS.three[i][0]:''));
+    btn.title=ids.length>1?SETTINGS.three[i][0]:'Рассмотреть карту';
+    btn.append(picture(id));
+    btn.onclick=()=>select(i);
+    node.append(btn);
+  });
+}
+function renderReading(){
+  const multi=current.ids.length===3, title=$('readingTitle');
+  $('reading').classList.toggle('multiple',multi);
+  $('start').hidden=true;
+  $('reading').hidden=false;
+  title.className=current.question.length>92?'long':current.question?'question':'';
+  title.textContent=current.question || (multi?'Ваши три карты':'Ваша карта');
+  $('note').placeholder=multi?'Мои мысли о трёх картах…':'Мои мысли и чувства…';
+  $('note').value=originalNote=current.note;
+  $('thumbnails').hidden=!multi;
+  $('zoomHint').hidden=multi;
+  $('thumbnails').replaceChildren();
+  if(multi)thumbList($('thumbnails'),current.ids,showArt);
+  showArt(0);
+  $('viewArt').classList.remove('reveal');
+  void $('viewArt').offsetWidth;
+  $('viewArt').classList.add('reveal');
+  one('#again span').textContent=multi?'Вытянуть ещё три':'Вытянуть ещё одну';
+  updateSave();
+  window.scrollTo(0,0);
+  title.focus({preventScroll:true});
+}
+async function draw(count){
+  if(busy)return;
+  busy=true;
+  const fan=$('fan'), homeScreen=!current;
+  const previous=deck.snapshot();
+  const question=$('question').value.trim();
+  $('question').blur();
+  const ids=deck.take(count);
+  if(homeScreen){
+    fan.classList.remove('mixing');
+    fan.classList.add('busy','drawing');
+    $('question').readOnly=true;
+    $('ideas').disabled=true;
+  }
+  let networkTimer,noticeTimer;
+  try{
+    const transition=Promise.all([wait(homeScreen?385:100),...ids.map(id=>loaded(picture(id)))]);
+    if(telegramView){
+      noticeTimer=setTimeout(()=>toast(count===1?'Загружаем карту…':'Загружаем карты…',1600),1250);
+      await Promise.race([transition,new Promise((_,reject)=>{
+        networkTimer=setTimeout(()=>reject(Error('Не удалось загрузить карту вовремя')),20000);
+      })]);
+    }else await transition;
+    const id=Date.now().toString(36)+'-'+Mak.randomIndex(1000000000).toString(36);
+    current={id,ids,question,date:new Date().toISOString(),note:''};
+    writeKey('deck',deck.snapshot());
+    renderReading();
+  } catch(err) {
+    deck.rest=previous.rest;
+    deck.last=previous.last;
+    toast(window.INLINE_ART?'Не удалось прочитать карту. Скачайте файл целиком.':'Карта ещё не загружена. Проверьте подключение и попробуйте снова.',4600);
+    console.error(err);
+  } finally{
+    clearTimeout(networkTimer);
+    clearTimeout(noticeTimer);
+    fan.classList.remove('busy','drawing');
+    $('question').readOnly=false;
+    $('ideas').disabled=false;
+    busy=false;
+  }
+}
+$('ask').addEventListener('submit',ev=>{ev.preventDefault();draw(1)});
+$('question').addEventListener('keydown',ev=>{
+  if(ev.key==='Enter' && !ev.shiftKey && !ev.isComposing){ev.preventDefault();draw(1)}
+});
+function resizeQuestion(){
+  const q=$('question');
+  if(!q.offsetWidth)return;
+  q.style.height='auto';
+  q.style.overflowY='hidden';
+  q.style.height=(q.scrollHeight+1)+'px';
+  q.style.overflowY=q.scrollHeight>q.clientHeight?'auto':'hidden';
+}
+$('question').addEventListener('input',resizeQuestion);
+window.addEventListener('resize',resizeQuestion);
+if(document.fonts)document.fonts.ready.then(resizeQuestion);
+click('fan',()=>draw(1));
+click('trio',()=>draw(3));
+click('again',()=>protectNote(()=>draw(current.ids.length)));
+click('nextReflection',()=>{
+  const all=SETTINGS.prompts;
+  reflectIndex=(reflectIndex+1)%all.length;
+  $('reflection').textContent=all[reflectIndex];
+});
+let viewing=[],viewIndex=0;
+function view(ids,i=0){
+  viewing=ids;
+  viewIndex=(i+ids.length)%ids.length;
+  $('fullImage').alt=names.get(ids[viewIndex]);
+  $('fullImage').src=src(ids[viewIndex]);
+  one('#viewer .switch').hidden=ids.length===1;
+  $('counter').textContent=(viewIndex+1)+' из '+ids.length;
+  show('viewer');
+}
+click('viewArt',()=>view(current.ids,activeCard));
+click('zoomHint',()=>view(current.ids,activeCard));
+click('next',()=>view(viewing,viewIndex+1));
+click('prev',()=>view(viewing,viewIndex-1));
+$('viewer').addEventListener('keydown',ev=>{
+  if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){
+    ev.preventDefault();
+    view(viewing,viewIndex+(ev.key==='ArrowLeft'?-1:1));
+  }
+});
+click('downloadOne',()=>downloadPictures([viewing[viewIndex]]));
+function updateSave(){
+  const saved=entries.some(x=>x.id===current?.id);
+  const done=saved&&!hasChanges();
+  one('#save span').textContent=done?'В дневнике':saved?'Сохранить':'В дневник';
+  one('#save svg').outerHTML=icon(done?'ok':'journal');
+  $('save').title=done?'Открыть запись в дневнике':'Сохранить карты, вопрос и заметку';
+}
+$('note').addEventListener('input',updateSave);
+
+;
+'use strict';
+const journalFormat='aphrodite-diary-1';
+let editing=null,entries=[],volatileMode=false;
+const dateText=value=>new Date(value).toLocaleString('ru-RU',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'});
+function temporary(){
+  volatileMode=true;
+  $('where').textContent='Браузер не позволяет записать данные на диск. Сейчас записи останутся только до закрытия или обновления страницы. Скачайте копию, чтобы сохранить их.';
+}
+try {
+  const raw=localStorage.getItem(storeKey+'entries');
+  if(raw) entries=Mak.validateEntries(JSON.parse(raw),names);
+  localStorage.setItem(storeKey+'test','1');
+  localStorage.removeItem(storeKey+'test');
+} catch{temporary()}
+function commit(list){
+  entries=list;
+  if(!volatileMode&&!writeKey('entries',entries))temporary();
+  if(volatileMode) return false;
+  return true;
+}
+function journalStatus(){
+  if(volatileMode)toast('Доступно только в этой вкладке. Скачайте копию дневника.',5800);
+  else toast('Запись сохранена в дневнике');
+}
+function renderEntries(){
+  const container=$('entries');
+  container.replaceChildren();
+  $('export').disabled=!entries.length;
+  if(!entries.length){
+    const msg=make('p','Сохраните первую карту кнопкой «В дневник». Здесь появятся ваш вопрос, рисунок и заметки.','empty');
+    msg.insertAdjacentHTML('afterbegin',icon('journal'));
+    container.append(msg);
+    return;
+  }
+  let offset=0;
+  function addPage(){
+    for(const entry of entries.slice(offset,offset+24)){
+      const row=make('button',null,'item');
+      const info=make('span');
+      const date=make('span',dateText(entry.date)+' · '+Mak.plural(entry.ids.length),'date');
+      info.append(date,make('strong',entry.question || 'Свободная практика'));
+      if(entry.note)info.append(make('small',entry.note.slice(0,90)));
+      const mini=picture(entry.ids[0]);mini.loading='lazy';mini.alt='';
+      row.append(mini,info);
+      row.insertAdjacentHTML('beforeend',icon('forward'));
+      row.onclick=()=>openEntry(entry);
+      container.append(row);
+    }
+    offset+=24;
+    if(offset<entries.length){
+      const next=make('button','Показать ещё','subtle');
+      next.onclick=()=>{next.remove();addPage()};
+      container.append(next);
+    }
+  }
+  addPage();
+}
+function openEntry(entry){
+  editing=entry;
+  $('entryDate').textContent=dateText(entry.date);
+  $('entryQuestion').textContent=entry.question||'Свободная практика';
+  $('entryNote').value=entry.note;
+  thumbList($('entryPics'),entry.ids,i=>view(entry.ids,i));
+  show('entry');
+}
+click('navJournal',()=>{renderEntries();show('journal')});
+click('save',()=>{
+  const updated={...current,note:$('note').value};
+  const i=entries.findIndex(item=>item.id===updated.id);
+  if(i>=0 && !hasChanges()){openEntry(entries[i]);return}
+  commit(i<0?[updated,...entries]:entries.map(it=>it.id===updated.id?updated:it));
+  current=updated;
+  originalNote=updated.note;
+  updateSave();
+  journalStatus();
+});
+click('editSave',()=>{
+  const updated={...editing,note:$('entryNote').value};
+  commit(entries.map(it=>it.id===editing.id?updated:it));
+  if(current?.id===editing.id){
+    const dirty=hasChanges();
+    current=updated;
+    if(!dirty) $('note').value=updated.note;
+    originalNote=updated.note;
+    updateSave();
+  }
+  $('entry').close();
+  renderEntries();
+  journalStatus();
+});
+click('delete',()=>askConfirm('Удалить запись?','Карта останется в колоде. Эта запись исчезнет из дневника.', 'Удалить',()=>{
+  const keep=entries.filter(it=>it.id!==editing.id);
+  if(!volatileMode&&!writeKey('entries',keep)){
+    toast('Браузер не разрешил удалить запись. Попробуйте ещё раз.');return;
+  }
+  entries=keep;
+  if(current?.id===editing.id){
+    if(!hasChanges())$('note').value='';
+    current.note=originalNote='';
+    updateSave();
+  }
+  $('entry').close();
+  renderEntries();
+  toast('Запись удалена');
+}));
+click('export',()=>{
+  const data=JSON.stringify({format:journalFormat,entries},null,2);
+  saveBlob([data],'application/json','Дневник Афродиты '+new Date().toISOString().slice(0,10)+'.json');
+});
+click('import',()=>$('loadFile').click());
+$('loadFile').addEventListener('change',async e=>{
+  const f=e.target.files[0];
+  e.target.value='';
+  if(!f)return;
+  try{
+    if(f.size>25*1024*1024) throw Error('Размер');
+    const parsed=JSON.parse(await f.text());
+    if(parsed.format!==journalFormat)throw Error('Формат');
+    const incoming=Mak.validateEntries(parsed.entries,names);
+    const next=Mak.merge(entries,incoming);
+    const extra=next.length-entries.length;
+    if(!extra){toast('Все записи из этой копии уже есть в дневнике.');return}
+    askConfirm('Загрузить копию?', 'Новых записей — '+extra+'. Текущие записи сохранятся. Если запись уже есть, останется местная версия.', 'Добавить',()=>{
+      commit(next);
+      renderEntries();
+      if(current)updateSave();
+      toast(volatileMode?'Копия открыта только в этой вкладке.':'Дневник дополнен');
+    });
+  }catch{toast('Не удалось прочитать копию. Выберите JSON-файл из этого дневника.',4700)}
+});
+
+// Текст формируется на устройстве. В адресе ChatGPT нет сведений из дневника.
+let sharing=null;
+function startShare(entry){
+  sharing=entry;
+  $('copyStatus').textContent='';
+  $('include').checked=false;
+  $('includeBox').hidden=!entry.note.trim();
+  $('prompt').value=Mak.message(entry,names,SETTINGS);
+  one('#photo span').textContent=entry.ids.length===1?'Скачать карту':'Скачать три карты';
+  thumbList($('sharePics'),entry.ids,i=>view(entry.ids,i));
+  show('share');
+}
+click('chat',()=>startShare({...current,note:$('note').value}));
+click('entryChat',()=>startShare({...editing,note:$('entryNote').value}));
+let withoutNote='';
+$('include').addEventListener('change',()=>{
+  const t=$('prompt');
+  const added='\n\nМои заметки\n'+sharing.note;
+  if($('include').checked){
+    withoutNote=t.value;
+    t.value+=added;t.scrollTop=t.scrollHeight;
+  }else{
+    const idx=t.value.lastIndexOf('\n\nМои заметки\n');
+    t.value=t.value.endsWith(added)?t.value.slice(0,-added.length):idx>=0?t.value.slice(0,idx):withoutNote;
+    t.scrollTop=0;
+  }
+});
+async function copyMessage(go){
+  const t=$('prompt');
+  if(!t.value.trim()){$('copyStatus').textContent='Напишите текст для чата.';t.focus();return}
+  let ok=false;
+  if(navigator.clipboard?.writeText){
+    try{await navigator.clipboard.writeText(t.value);ok=true}catch{}
+  }
+  if(!ok) {
+    t.focus({preventScroll:true});t.select();t.setSelectionRange(0,t.value.length);
+    try{ok=document.execCommand('copy')}catch{}
+  }
+  if(ok) {
+    $('copyStatus').textContent='Скопировано. Вставьте текст в чат и отправьте его, когда будете готовы. ';
+    const link=make('a','Открыть ChatGPT');
+    link.href='https://chatgpt.com/';link.target='_blank';link.rel='noreferrer noopener';link.style.textDecoration='underline';
+    $('copyStatus').append(link);
+    $('copyStatus').scrollIntoView({block:'nearest'});
+    if(go&&!telegramView)window.open('https://chatgpt.com/','_blank','noopener,noreferrer');
+  } else {
+    const help=$('copyStatus');
+    help.textContent='Текст выделен. Скопируйте его вручную через меню или Ctrl + C. ';
+    const link=make('a','Открыть ChatGPT');
+    link.href='https://chatgpt.com/';link.target='_blank';link.rel='noreferrer noopener';link.style.textDecoration='underline';
+    help.append(link);
+    help.scrollIntoView({block:'nearest'});
+  }
+}
+if(!telegramView)click('openChat',()=>copyMessage(true));
+click('copy',()=>copyMessage(false));
+click('photo',()=>downloadPictures(sharing.ids));
+async function downloadPictures(ids){
+  try{
+    const images=ids.map(picture);
+    await Promise.all(images.map(loaded));
+    const h=Math.min(...images.map(img=>img.naturalHeight));
+    const sizes=images.map(img=>Math.round(img.naturalWidth*h/img.naturalHeight));
+    const gap=20;
+    const canvas=make('canvas');
+    canvas.width=sizes.reduce((a,b)=>a+b,0)+gap*(ids.length-1);
+    canvas.height=h;
+    const ctx=canvas.getContext('2d');
+    ctx.fillStyle='#101736';ctx.fillRect(0,0,canvas.width,h);
+    let x=0;
+    images.forEach((img,i)=>{ctx.drawImage(img,x,0,sizes[i],h);x+=sizes[i]+gap});
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.95));
+    if(!blob)throw Error();
+    const filename='Афродита '+ids.join('-')+'.jpg';
+    if(navigator.canShare && navigator.share && matchMedia('(pointer: coarse)').matches){
+      try{
+        const files=[new File([blob],filename,{type:'image/jpeg'})];
+        if(navigator.canShare({files})){await navigator.share({files});return}
+      } catch(e){if(e.name==='AbortError')return}
+    }
+    saveBlob([blob],'image/jpeg',filename);
+  }catch{
+    // В некоторых браузерах canvas запрещён для отдельных локальных файлов.
+    if(ids.length===1)assetDownload(src(ids[0]),'Афродита '+ids[0]+'.webp');
+    else toast('Откройте миниатюру и скачайте каждую карту отдельно.',4800);
+  }
+}
+
+;
+'use strict';
+// Список идей отсортирован так, чтобы в начале встречались разные темы.
+const allTopics=Object.keys(QUESTIONS);
+const allQuestions=Object.values(QUESTIONS).flatMap(arr=>arr.map((q,i)=>({q,i})))
+  .sort((a,b)=>a.i-b.i).map(v=>v.q);
+$('topic').append(new Option('Все темы · '+allQuestions.length,''));
+allTopics.forEach(t=>$('topic').append(new Option(t,t)));
+let shown=0,matched=[];
+const normalize=s=>s.toLocaleLowerCase('ru').replaceAll('ё','е');
+function useQuestion(q){
+  $('question').value=q;
+  $('questions').close();
+  resizeQuestion();
+  if(!window.matchMedia('(pointer:coarse)').matches){
+    $('question').focus({preventScroll:true});
+    $('question').setSelectionRange(0,0);
+  }
+}
+function moreQuestions(){
+  const list=$('qList');
+  for(const s of matched.slice(shown,shown+24)){
+    const b=make('button',s);
+    b.insertAdjacentHTML('beforeend',icon('forward'));
+    b.onclick=()=>useQuestion(s);
+    list.append(b);
+  }
+  shown+=24;
+  $('moreQ').hidden=shown>=matched.length;
+}
+function refreshQuestions(){
+  const group=$('topic').value;
+  const terms=normalize($('find').value.trim()).split(/\s+/);
+  matched=(group?QUESTIONS[group]:allQuestions).filter(q=>terms.every(t=>normalize(q).includes(t)));
+  shown=0;
+  $('qList').replaceChildren();
+  $('randomQ').disabled=matched.length===0;
+  if(!matched.length)$('qList').append(make('p','Попробуйте другое слово или выберите все темы.','empty'));
+  moreQuestions();
+}
+click('ideas',()=>{
+  $('find').value='';
+  refreshQuestions();
+  show('questions');
+});
+$('topic').addEventListener('change',refreshQuestions);
+$('find').addEventListener('input',refreshQuestions);
+click('moreQ',moreQuestions);
+click('randomQ',()=>{if(matched.length) useQuestion(matched[Mak.randomIndex(matched.length)])});
+SETTINGS.guide.forEach(([title,...paragraphs],i)=>{
+  const block=make('details'), heading=make('summary',title);
+  heading.insertAdjacentHTML('beforeend',icon('down'));
+  block.append(heading,...paragraphs.map(p=>make('p',p)));
+  if(!i)block.open=true;
+  $('chapters').append(block);
+});
+click('navGuide',()=>show('guide'));
+click('downloadGuide',()=>{
+  const guide=[SETTINGS.title.join(' '),'Практика с метафорическими картами',one('#guide .introText').textContent,
+    ...SETTINGS.guide.map(chapter=>chapter.join('\n\n')),'Идеи вопросов',
+    ...allTopics.map(t=>t+'\n\n'+QUESTIONS[t].map(q=>'• '+q).join('\n')),
+    'Лист дневника\n\nДата\n\nМой вопрос\n\nЧто я вижу\n\nКак я себя чувствую\n\nКакие воспоминания или образы приходят\n\nЧто я хочу взять с собой\n\nМой следующий шаг'];
+  saveBlob(['\uFEFF',guide.join('\n\n\n').replaceAll('\n','\r\n')],'text/plain;charset=utf-8','Афродита — Практика и вопросы.txt');
+});
+const wide=$('wide');
+wide.hidden=!document.fullscreenEnabled;
+document.addEventListener('fullscreenchange',()=>{
+  const active=Boolean(document.fullscreenElement);
+  wide.innerHTML=icon(active?'compress':'expand');
+  wide.title=active?'Выйти из полноэкранного режима':'На весь экран';
+  wide.setAttribute('aria-label',wide.title);
+});
+click('wide',async()=>{
+  try{
+    if(document.fullscreenElement)await document.exitFullscreen();
+    else await document.documentElement.requestFullscreen();
+  }catch{toast('Браузер не разрешил полноэкранный режим.')}
+});
+// Немузыкальный шум моря. Только после нажатия на кнопку, без внешних записей.
+let ocean=null;
+function waves(){
+  const ctx=new (window.AudioContext||window.webkitAudioContext)();
+  const master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
+  const buffer=ctx.createBuffer(2,Math.round(ctx.sampleRate*9.7),ctx.sampleRate);
+  for(let c=0;c<2;c++){
+    const samples=buffer.getChannelData(c);
+    for(let i=0;i<samples.length;i++) samples[i]=2*Math.random()-1;
+  }
+  function sway(param,frequency,depth){
+    const wave=ctx.createOscillator(), gain=ctx.createGain();
+    wave.frequency.value=frequency;
+    gain.gain.value=depth;
+    wave.connect(gain).connect(param);
+    wave.start();
+  }
+  for(const [cutoff,period,gain,rate] of [[480,8.1,.33,1],[1650,10.3,.078,.83],[270,14.2,.27,.73]]){
+    const source=ctx.createBufferSource();
+    source.buffer=buffer;source.loop=true;source.playbackRate.value=rate;
+    const low=ctx.createBiquadFilter(),high=ctx.createBiquadFilter(),volume=ctx.createGain();
+    low.type='lowpass';low.frequency.value=cutoff;low.Q.value=-3;
+    high.type='highpass';high.frequency.value=76;
+    volume.gain.value=gain;
+    sway(low.frequency,1/period,cutoff*.42);
+    sway(volume.gain,1/period,gain*.65);
+    source.connect(high).connect(low).connect(volume).connect(master);
+    source.start(0,Math.random()*7);
+  }
+  return {ctx,master};
+}
+let soundOn=false,fade;
+click('sound',async()=>{
+  try{
+    if(!ocean)ocean=waves();
+    const {ctx,master}=ocean;
+    clearTimeout(fade);
+    soundOn=!soundOn;
+    if(soundOn)await ctx.resume();
+    master.gain.cancelScheduledValues(ctx.currentTime);
+    master.gain.setTargetAtTime(soundOn?.52:0,ctx.currentTime,soundOn?.55:.1);
+    if(!soundOn)fade=setTimeout(()=>ctx.suspend(),750);
+    $('sound').setAttribute('aria-pressed',String(soundOn));
+    $('sound').innerHTML=icon(soundOn?'sound':'muted');
+    $('sound').title=soundOn?'Выключить шум моря':'Включить шум моря';
+  }catch{soundOn=false;toast('В этом браузере звук недоступен.')}
+});
+
+;
+'use strict';
+// При отсутствии кэша браузера работает исходный режим хранения в памяти вкладки.
+const diskDeck=(()=>{
+  let setup;
+  const canUse=()=>{
+    try{return window.isSecureContext && 'serviceWorker' in navigator && !!window.MessageChannel && 'caches' in window;}
+    catch{return false}
+  };
+  const limited=(promise,timeout)=>Promise.race([promise,new Promise(resolve=>setTimeout(resolve,timeout))]);
+  async function prepare(){
+    if(!canUse())return;
+    try{
+      const api=navigator.serviceWorker;
+      const reg=await api.register('sw.js',{scope:'./',updateViaCache:'none'});
+      await api.ready;
+      if(!api.controller)await new Promise(resolve=>api.addEventListener('controllerchange',resolve,{once:true}));
+      return reg;
+    }catch{}
+  }
+  async function check(){
+    if(!canUse())return false;
+    try{
+      const active=navigator.serviceWorker.controller;
+      if(!active||active.scriptURL!==new URL('sw.js',location.href).href)return false;
+      const msg=new MessageChannel();
+      const answer=new Promise(resolve=>{msg.port1.onmessage=e=>resolve(e.data==='complete')});
+      active.postMessage('check-deck',[msg.port2]);
+      const ok=await limited(answer,3500);
+      msg.port1.close();
+      if(ok){
+        $('connection').textContent='Все 150 карт сохранены в этом браузере.';
+        $('localHint').textContent='Пока браузер хранит файлы, эту ссылку можно открыть снова без интернета. Telegram может удалить временные файлы. Для общения с ChatGPT нужен интернет.';
+        $('available').textContent='Загружено 150 из 150 карт';
+        $('retry').hidden=true;
+        $('allCards').hidden=false;
+        $('allCards').value=$('allCards').max=CARDS.length;
+        $('offline').classList.add('cached');
+        $('offline').setAttribute('aria-label','Офлайн. Колода загружена');
+        $('offlineIcon').innerHTML=icon('ok');
+        return true;
+      }
+    }catch{}
+    return false;
+  }
+  return {check,enable:()=>limited(setup||(setup=prepare()),4200)};
+})();
+
+// Работает также во встроенных браузерах без Service Worker и Cache Storage.
+// В памяти этой вкладки находятся только выбранные пользователем изображения.
+(()=>{
+  const button=$('offline'),title=$('connection'),start=$('retry'),bar=$('allCards'),label=$('offlineText');
+  const total=CARDS.length;
+  let running=false;
+  click('offline',()=>show('offlineSheet'));
+  async function load(id){
+    if(tabPictures.has(id))return;
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),22000);
+    try{
+      const resp=await fetch(src(id),{signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+      if(!resp.ok)throw Error('Загрузка прервана');
+      const data=await resp.arrayBuffer(), header=new DataView(data);
+      if(data.byteLength<20 || header.getUint32(0)!==0x52494646 || header.getUint32(8)!==0x57454250 ||
+         header.getUint32(4,true)+8!==data.byteLength)throw Error('Неполное изображение');
+      const file=new Blob([data],{type:'image/webp'});
+      tabPictures.set(id,URL.createObjectURL(file));
+    }finally{clearTimeout(timer)}
+  }
+  function refresh(){
+    const n=tabPictures.size,done=n===total;
+    label.textContent=done||!running?'Офлайн':n+' / '+total;
+    bar.hidden=false;bar.max=total;bar.value=n;
+    $('available').textContent='Загружено '+n+' из '+total+' карт';
+    button.classList.toggle('cached',done);
+    title.textContent=done?'Готово. В этой вкладке можно продолжать без интернета.':
+      running?'Загружаем колоду. Можно закрыть это окно и выбирать карты.':'Загрузка прервалась. Проверьте подключение и попробуйте ещё раз.';
+    start.hidden=done||running;
+    start.textContent='Продолжить загрузку';
+    $('offlineIcon').innerHTML=icon(done?'ok':running?'download':'refresh');
+    button.setAttribute('aria-label','Офлайн. '+(done?'Колода загружена':$('available').textContent));
+  }
+  async function preload(){
+    if(running||tabPictures.size===total)return;
+    running=true;refresh();
+    await diskDeck.enable();
+    const queue=CARDS.map(pair=>pair[0]).filter(key=>!tabPictures.has(key));
+    async function fetchPart(){
+      while(queue.length){
+        const id=queue.shift();
+        try{await load(id)}catch{if(navigator.onLine===false)break;continue}
+        if(tabPictures.size%3===0)refresh();
+      }
+    }
+    try{await Promise.all(Array.from({length:4},fetchPart))}
+    finally{
+      running=false;refresh();
+      if(tabPictures.size===total){
+        const stored=await diskDeck.check();
+        if(!stored)$('localHint').textContent='Оставьте эту вкладку открытой и не обновляйте её без интернета. Для повторного запуска и общения с ChatGPT понадобится сеть.';
+        if(!$('offlineSheet').open)toast(stored?'Колода сохранена в этом браузере.':'Все карты загружены. Оставьте вкладку открытой.',3500);
+      }
+    }
+  }
+  click('retry',preload);
+  diskDeck.check().then(saved=>{if(saved)diskDeck.enable()});
+})();
+
+$('paper').hidden=true;
+$('frame').hidden=false;
+resizeQuestion();
+</script>
+</body>
+</html>
