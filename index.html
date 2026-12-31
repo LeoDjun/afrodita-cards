@@ -15,7 +15,7 @@
   <meta property="og:title" content="Жемчужина Афродиты">
   <meta property="og:description" content="Вытяните одну или три метафорические карты. 150 иллюстраций, вопросы для размышления и личный дневник на вашем устройстве.">
   <link rel="manifest" href="app.webmanifest">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RvxZfplFq31EL2JfHp7HP2CN2sYDFah3gNgEPFxBadg='; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-jd+yRwR+nuPT+S2rP1/N9wl5NUpE5YY/FrsqMAoeWbQ='; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#101737">
   <meta name="referrer" content="no-referrer">
@@ -488,6 +488,62 @@ h1 em{letter-spacing:-.025em}
 #paper .single a{background:var(--gold);color:var(--ink);font-weight:650;padding:12px 38px;border-radius:50px}
 #paper a:target{border-color:var(--gold);color:var(--gold);scroll-margin-top:33vh}
 dialog:not([open]){display:none}
+
+/* Встроенные браузеры iOS иногда сворачивают вложенную область flex с процентной высотой. */
+dialog.sheet[open]{
+  --sheet-room:calc(100vh - 32px);
+  --available:var(--visible-room,var(--sheet-room));
+  position:fixed;inset:0;margin:auto;
+  max-height:min(1050px,var(--available));max-width:calc(100vw - 24px);
+  min-height:0;box-sizing:border-box;
+}
+@supports(height:100dvh){dialog.sheet[open]{--sheet-room:calc(100dvh - 32px)}}
+dialog.sheet.sized[open]{top:var(--sheet-top,12px);bottom:auto;margin:0 auto;transform:none;animation:none}
+dialog.sheet[open] > header{flex:0 0 auto;min-width:0}
+dialog.sheet[open] > .scroll{
+  min-height:0;min-width:0;max-height:none;flex:0 1 auto;
+  width:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;
+  -webkit-overflow-scrolling:touch;scroll-padding-block:12px;
+}
+#questions[open]{
+  display:grid;grid-template-rows:auto minmax(0,1fr);
+  height:min(780px,var(--available));max-height:var(--available);
+}
+#questions[open] > .scroll{height:auto;align-self:stretch}
+#questions .introText{margin-bottom:16px;font-size:16px;line-height:1.45}
+#questions .qTools{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:10px}
+#questions .qTools select{font-size:16px;width:100%;min-width:0;padding:10px 28px 10px 13px;white-space:nowrap;text-overflow:ellipsis;
+ -webkit-appearance:none;appearance:none;
+ background-image:linear-gradient(45deg,transparent 50%,#f6d39a 50%),linear-gradient(135deg,#f6d39a 50%,transparent 50%);
+ background-size:6px 6px,6px 6px;background-repeat:no-repeat;background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%}
+#questions .qTools button{width:auto;padding:10px 14px;gap:7px}
+#questions .search{width:100%;margin:12px 0 5px}
+#questions .search input{min-width:0;width:100%;font-size:16px}
+#questions .list button{line-height:1.45;gap:12px}
+#questions .list button:active{background:rgba(246,211,154,.11)}
+#questions #moreQ{min-height:48px;margin-top:12px}
+#sound{position:relative;touch-action:manipulation}
+#sound[aria-busy=true]:after{content:"";position:absolute;inset:-1px;border:2px solid transparent;border-right-color:var(--gold);border-radius:50%;animation:seaWait .85s linear infinite}
+#sound[aria-pressed=true]{background:#f6d39a20;box-shadow:0 0 14px #f6d39a1a}
+@keyframes seaWait{to{transform:rotate(360deg)}}
+@media(max-width:800px),(max-height:620px){
+  dialog.sheet[open]{--pad:18px;width:min(665px,calc(100vw - 26px));top:var(--sheet-top,0px);bottom:auto;margin:0 auto;transform:none;animation:none}
+  dialog.sheet[open] > header{padding-block:12px}
+  dialog.sheet[open] > header .close{margin-right:-4px}
+  dialog.sheet[open] > .scroll{padding-block:15px 22px}
+  #questions .list button{padding:15px 2px}
+  #questions .qTools button{padding-inline:11px;font-size:14px}
+  #questions .introText{margin-bottom:12px}
+}
+@media(max-width:380px){#questions .qTools{gap:7px}#questions .qTools button .icon{display:none}#questions .qTools select{padding-left:10px}}
+@media(max-width:332px){#questions .qTools{grid-template-columns:1fr}#questions .qTools button{width:100%}}
+@media(max-height:500px){
+  dialog.sheet[open] > header{padding-block:5px}
+  dialog.sheet[open] h2{font-size:26px}
+  #questions .introText{display:none}
+  dialog.sheet[open] > .scroll{padding-top:10px}
+}
+
 </style>
 </head>
 <body data-telegram>
@@ -569,7 +625,7 @@ dialog:not([open]){display:none}
   <dialog id="questions" aria-labelledby="qTitle" class="sheet">
     <header><h2 id="qTitle">Идеи вопросов</h2><button class="iconBtn close" aria-label="Закрыть"><i data-i="close"></i></button></header>
     <div class="scroll">
-      <p class="introText">Выберите вопрос и измените его под себя. В розыгрыше участвует вся колода.</p>
+      <p class="introText">Выберите вопрос. Его можно изменить.</p>
       <div class="qTools">
         <label class="sr-only" for="topic">Тема вопроса</label>
         <select id="topic"></select>
@@ -1467,7 +1523,51 @@ function saveBlob(contents,type,filename) {
   assetDownload(url,filename);
   setTimeout(()=>URL.revokeObjectURL(url),30000);
 }
+// Высота видимой области меняется при появлении клавиатуры и скрытии панелей Telegram.
+function sizeSheet(d) {
+  if(!d.hasAttribute('open')||!d.classList.contains('sheet'))return;
+  const view=window.visualViewport;
+  const height=Math.floor(view?.height||window.innerHeight||document.documentElement.clientHeight);
+  if(!height||height<115)return;
+  const gap=height<460?6:14;
+  const room=height-gap*2;
+  d.style.setProperty('--visible-room',room+'px');
+  const mobile=window.matchMedia('(max-width:800px),(max-height:620px)').matches;
+  if(mobile || height<window.innerHeight-90){
+    d.classList.add('sized');
+    const t=Math.round((view?.offsetTop||0)+Math.max(gap,(height-d.offsetHeight)*.5));
+    d.style.setProperty('--sheet-top',t+'px');
+    const scroll=d.querySelector('.scroll');
+    const field=document.activeElement;
+    if(scroll&&field&&scroll.contains(field)&&field.matches('input,textarea,select')){
+      const rect=field.getBoundingClientRect(), bounds=scroll.getBoundingClientRect();
+      if(rect.top<bounds.top+6)scroll.scrollTop+=rect.top-bounds.top-8;
+      else if(rect.bottom>bounds.bottom-6)scroll.scrollTop+=rect.bottom-bounds.bottom+8;
+    }
+  }else d.classList.remove('sized');
+}
+let sizingSheets=0;
+function arrangeSheets(){
+  if(sizingSheets)return;
+  sizingSheets=requestAnimationFrame(()=>{
+    sizingSheets=0;
+    document.querySelectorAll('dialog.sheet[open]').forEach(sizeSheet);
+  });
+}
+window.addEventListener('resize',arrangeSheets);
+if(window.visualViewport){
+  window.visualViewport.addEventListener('resize',arrangeSheets);
+  window.visualViewport.addEventListener('scroll',arrangeSheets);
+}
+document.addEventListener('focusin',arrangeSheets);
+document.addEventListener('focusout',arrangeSheets);
+if(typeof ResizeObserver==='function'){
+  const observeSheet=new ResizeObserver(arrangeSheets);
+  document.querySelectorAll('dialog.sheet').forEach(d=>observeSheet.observe(d));
+}
+
 function show(id) {
+  if(id==='questions'&&document.activeElement?.matches('input,textarea'))document.activeElement.blur();
   const d=$(id);
   if(typeof d.showModal!=='function'){
     d.showModal=()=>d.setAttribute('open','');
@@ -1477,6 +1577,8 @@ function show(id) {
   if(!d.open) d.showModal();
   const box=d.querySelector('.scroll');
   if(box) box.scrollTop=0;
+  sizeSheet(d);
+  arrangeSheets();
 }
 function dismiss(d) {
   if(d.id==='entry' && $('entryNote').value!==editing.note){
@@ -1995,53 +2097,66 @@ click('wide',async()=>{
     else await document.documentElement.requestFullscreen();
   }catch{toast('Браузер не разрешил полноэкранный режим.')}
 });
-// Немузыкальный шум моря. Только после нажатия на кнопку, без внешних записей.
-let ocean=null;
-function waves(){
-  const ctx=new (window.AudioContext||window.webkitAudioContext)();
-  const master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
-  const buffer=ctx.createBuffer(2,Math.round(ctx.sampleRate*9.7),ctx.sampleRate);
-  for(let c=0;c<2;c++){
-    const samples=buffer.getChannelData(c);
-    for(let i=0;i<samples.length;i++) samples[i]=2*Math.random()-1;
+// Встроенный проигрыватель работает с обычным MP3, в том числе в браузере Telegram.
+(()=>{
+  const button=$('sound');
+  const track=document.createElement('audio');
+  track.loop=true;
+  track.preload='none';
+  track.setAttribute('playsinline','');
+  track.setAttribute('aria-hidden','true');
+  const file=document.body.dataset.seaSrc||'surf.mp3';
+  let state='off', attempt=0, delay=0;
+  function display(next){
+    state=next;
+    const playing=next==='playing', starting=next==='loading';
+    button.setAttribute('aria-pressed',String(playing));
+    button.setAttribute('aria-busy',String(starting));
+    button.title=starting?'Отменить загрузку шума моря':playing?'Выключить шум моря':'Включить шум моря';
+    button.innerHTML=icon(playing?'sound':'muted');
   }
-  function sway(param,frequency,depth){
-    const wave=ctx.createOscillator(), gain=ctx.createGain();
-    wave.frequency.value=frequency;
-    gain.gain.value=depth;
-    wave.connect(gain).connect(param);
-    wave.start();
+  function stop(){
+    ++attempt;
+    clearTimeout(delay);
+    display('off');
+    track.pause();
   }
-  for(const [cutoff,period,gain,rate] of [[480,8.1,.33,1],[1650,10.3,.078,.83],[270,14.2,.27,.73]]){
-    const source=ctx.createBufferSource();
-    source.buffer=buffer;source.loop=true;source.playbackRate.value=rate;
-    const low=ctx.createBiquadFilter(),high=ctx.createBiquadFilter(),volume=ctx.createGain();
-    low.type='lowpass';low.frequency.value=cutoff;low.Q.value=-3;
-    high.type='highpass';high.frequency.value=76;
-    volume.gain.value=gain;
-    sway(low.frequency,1/period,cutoff*.42);
-    sway(volume.gain,1/period,gain*.65);
-    source.connect(high).connect(low).connect(volume).connect(master);
-    source.start(0,Math.random()*7);
+  function fail(id,message){
+    if(id!==attempt||state==='off')return;
+    stop();
+    toast(message||'Прибой не загрузился. Проверьте соединение и нажмите ещё раз.',4300);
   }
-  return {ctx,master};
-}
-let soundOn=false,fade;
-click('sound',async()=>{
-  try{
-    if(!ocean)ocean=waves();
-    const {ctx,master}=ocean;
-    clearTimeout(fade);
-    soundOn=!soundOn;
-    if(soundOn)await ctx.resume();
-    master.gain.cancelScheduledValues(ctx.currentTime);
-    master.gain.setTargetAtTime(soundOn?.52:0,ctx.currentTime,soundOn?.55:.1);
-    if(!soundOn)fade=setTimeout(()=>ctx.suspend(),750);
-    $('sound').setAttribute('aria-pressed',String(soundOn));
-    $('sound').innerHTML=icon(soundOn?'sound':'muted');
-    $('sound').title=soundOn?'Выключить шум моря':'Включить шум моря';
-  }catch{soundOn=false;toast('В этом браузере звук недоступен.')}
-});
+  track.addEventListener('playing',()=>{
+    if(state==='off'){track.pause();return}
+    if(track.paused||state==='playing')return;
+    clearTimeout(delay);
+    display('playing');
+    toast('Шум моря включён',1400);
+  });
+  track.addEventListener('error',()=>{if(track.error)fail(attempt)});
+  track.addEventListener('pause',()=>{
+    if(track.paused&&state!=='off')stop();
+  });
+  track.addEventListener('ended',()=>{if(track.ended)stop()});
+  window.addEventListener('pagehide',stop);
+  click('sound',()=>{
+    if(state!=='off'){stop();toast('Шум моря выключен',1300);return}
+    const id=++attempt;
+    display('loading');
+    delay=setTimeout(()=>fail(id,'Звук не запустился. Проверьте соединение или повторите после звонка.'),15000);
+    try{
+      if(!track.getAttribute('src')||track.error)track.src=file;
+      // Вызов play должен происходить прямо в обработчике касания на iPhone.
+      const result=track.play();
+      if(result?.catch)result.catch(error=>{
+        if(error.name==='NotAllowedError'||error.name==='AbortError')
+          fail(id,'Телефон приостановил звук. Нажмите ещё раз после звонка или паузы.');
+        else fail(id);
+      });
+    }catch{fail(id)}
+  });
+})();
+
 
 ;
 'use strict';
